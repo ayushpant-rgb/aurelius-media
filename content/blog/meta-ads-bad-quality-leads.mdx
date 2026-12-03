@@ -17,6 +17,21 @@ keywords:
   - facebook ads junk leads
   - meta ads spam leads
   - how to fix facebook ad lead quality
+faqs:
+  - question: "Why am I getting low-quality or spam leads from Meta (Facebook) ads?"
+    answer: "The most common cause is Audience Network — Meta's network of third-party apps and mobile games, enabled by default via \"Advantage+ placements,\" where accidental taps and reward-driven clicks produce cheap, low-intent form-fills (analyses estimate up to ~67% invalid traffic). Other causes include bots/click fraud, optimizing for \"max leads\" instead of a downstream event, frictionless \"more volume\" instant forms with prefilled fields, no qualifying questions, loose targeting, and slow follow-up."
+  - question: "How do I turn off Audience Network on Meta ads?"
+    answer: "At the ad set level, find Placements, switch from \"Advantage+ placements\" to \"Manual placements,\" and uncheck Audience Network (at minimum uncheck Rewarded Video). Keep Facebook and Instagram feeds, Stories, and Reels. Save and give delivery a few days to re-stabilize before comparing lead quality."
+  - question: "Will turning off Audience Network increase my cost per lead?"
+    answer: "Usually yes — and that's expected. You're removing the cheapest, lowest-quality inventory, so raw cost-per-lead rises while cost per qualified lead typically falls. Judge the change on quality (qualified leads, booked calls), not volume."
+  - question: "How do I stop bot and fake leads from Meta ads?"
+    answer: "Exclude Audience Network, add block lists and audience exclusions, and put verification on your landing pages (reCAPTCHA, honeypot fields, OTP). Most powerfully, optimize for a downstream event bots can't complete — a qualified lead or purchase — and feed those outcomes back to Meta via the Conversions API. Watch the gap between Ads Manager clicks and analytics sessions to detect bots."
+  - question: "What should I optimize my Meta lead campaign for?"
+    answer: "Not \"maximize leads\" (any form-fill), which trains the algorithm to find the cheapest, lowest-intent submitters. Optimize for a downstream conversion — a qualified lead, booked call, or purchase — using Meta's Conversions / Conversions Leads optimization with your CRM data sent back via CAPI. Bots and accidental clickers can fill a form but can't become qualified customers, so this forces Meta toward real buyers."
+  - question: "Are Meta instant forms or landing pages better for lead quality?"
+    answer: "Instant forms maximize volume because they require almost no effort, which lets low-intent leads through. Landing pages introduce deliberate action (click, read, understand, submit), lowering volume but raising intent and quality. Use instant forms for high-volume, low-consideration offers and landing pages for higher-value services or anything that needs explanation. Setting instant forms to \"higher intent\" and requiring manual entry narrows the gap."
+  - question: "What's the most important metric for Meta lead quality?"
+    answer: "Cost per qualified lead (or cost per booked call), not cost per lead. Tag every lead's outcome in your CRM and verify traffic independently in GA4. Cost-per-lead alone rewards cheap, junk-heavy delivery; cost-per-qualified-lead reflects what actually grows the business."
 ---
 
 You open your CRM expecting hot prospects. Instead: "Asdf Asdf." A phone number that's one digit short. Someone in a city you don't serve who has no memory of ever contacting you. A lead that cost ₹40 and is worth exactly nothing.

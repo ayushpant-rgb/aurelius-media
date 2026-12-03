@@ -17,6 +17,19 @@ keywords:
   - AI share of voice
   - GEO measurement
   - AI search metrics
+faqs:
+  - question: "How do I measure AI search visibility?"
+    answer: "Build a prompt set — a fixed list of buyer-intent questions — and run it regularly across ChatGPT, Perplexity, Google AI Overviews, and Gemini, recording whether your brand is mentioned, cited, or recommended. Track six metrics against that set: mention rate, citation rate, share of voice, prompt coverage, sentiment/accuracy, and recommendation position. Start manually in a spreadsheet, then automate with a tool once scale demands it."
+  - question: "Can Google Analytics track AI search visibility?"
+    answer: "Only partially. GA4 can't see what happens inside an AI conversation — most AI influence is click-less, and when clicks do occur the referrer is often stripped into \"direct\" traffic. You can capture some AI referral traffic by creating a custom channel that isolates referrers like chatgpt.com and perplexity.ai, but treat it as an under-counting proxy, not a complete measure."
+  - question: "What's the difference between a mention and a citation in AI search?"
+    answer: "A mention is when the AI names your brand in its answer. A citation is when the AI links to your content as a source (which can also drive referral traffic and signals the model trusts your page). A recommendation is when the AI actively endorses you as the best option. Track all three separately — being mentioned among ten options is very different from being the recommendation."
+  - question: "What is a prompt set and why does it matter?"
+    answer: "A prompt set is a fixed, repeatable list of the questions your buyers actually ask — category, problem, comparison, and use-case queries. It's the foundation of AI visibility measurement because it's the denominator for your metrics: mention rate, share of voice, and prompt coverage are all measured against it. Without a stable prompt set, you're collecting anecdotes, not data."
+  - question: "Do I need a paid tool to measure AI visibility?"
+    answer: "Not to start. Manual prompt testing, a GA4 custom channel for AI referrals, branded-search tracking in Search Console, server-log bot-crawl monitoring, and self-reported attribution will give you a credible baseline for free. Paid tools like Profound, Peec AI, or Otterly become worth it when your prompt set grows, you want daily data, or you need to track competitors at scale."
+  - question: "Why do AI visibility results change every time I check?"
+    answer: "AI answers are non-deterministic — the same prompt can return different brands on different runs. That's why you should sample each prompt multiple times and across several engines, and report the rate and the trend over 2–3 months rather than any single snapshot. A one-off result will mislead you in both directions."
 ---
 
 You already know you should be showing up in AI search. The harder question is the one almost nobody can answer: **are you?**
