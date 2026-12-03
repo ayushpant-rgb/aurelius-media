@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-10-12",
+  "last_updated": "2026-12-03",
   "total_pages": 83,
   "architecture_rules": {
     "blog_images": {
@@ -166,6 +166,16 @@
         "Added /blog/google-ads-for-real-estate: LocaliQ 2026 real estate search benchmarks, product fit table, intent-tier keyword structure with Keyword Planner volumes and top-of-page bids for the US, UAE, India and UK (pulled 12 Oct 2026 via GoMarble on the Aurelius account, approved by Ayush), negatives and portal brand terms, enhanced conversions for leads and the 15 Jun 2026 Data Manager move, AI Max and Performance Max controls, LSA and Home Listings ads, market rules. Target query 'google ads for real estate'.",
         "Added /blog/real-estate-marketing-trends: ten 2026 trends with evidence and invest/test/watch/skip verdicts for agents vs developers across the US, UK, UAE and India, a regulation table and a section on unsourced industry statistics. Target query 'real estate marketing trends 2026' (Google autocomplete); slug has no year.",
         "All three: Firecrawl research (29 to 51 domains each), independent fact-check pass per post, chalk-style Higgsfield covers based on the EdTech pair, faqs[] mirroring <details>, no em dashes. Live blog posts on origin/main: 42."
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "summary": "Refreshed 7 live posts and added faqs frontmatter (FAQPage schema) to 22 older posts. No new routes, no page counts changed.",
+      "changes": [
+        "Refreshed /blog/meta-ads-updates to the December edition: new november-2026 and december-2026 sections, October completed, a status label (Live, Rolling out, In testing, Reported) on every changelog entry, corrected ad terms entry, faqs 7 to 10. Reason: Search Console clicks fell 374 to 50 (28 days to 30 Nov vs prior 28) after the post went stale.",
+        "Applied the intern's blog review to /blog/google-ads-for-real-estate (new title, setup-steps section, Data Manager API note updated), /blog/meta-ads-for-real-estate (Facebook and Instagram in title, 2 FAQs, lead destination comparison table), /blog/real-estate-marketing-trends (trend-matrix and budget-split sections), /blog/how-to-promote-a-podcast (sample-plan section), /blog/90-day-book-launch-marketing-plan (new title, launch-checklist and launch-budgets sections, inline CTA) and /blog/amazon-ads-for-authors (worked example, monthly-spend section, 2 FAQs, inline CTA).",
+        "Built faqs frontmatter from the existing <details> blocks on 22 live posts that had FAQs on the page but no FAQPage schema; why-meta-ads-stop-working now mirrors 8 for 8.",
+        "Published from a detached worktree on origin/main because the main checkout was 13 commits behind (site redesign)."
       ]
     }
   ],
