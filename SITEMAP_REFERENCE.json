@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-03",
-  "total_pages": 83,
+  "last_updated": "2026-12-04",
+  "total_pages": 85,
   "architecture_rules": {
     "blog_images": {
       "rule": "ogImage in MDX frontmatter MUST be a relative path starting with /. Never use absolute URLs (https://www.aureliusmedia.co/...) in ogImage frontmatter.",
@@ -176,6 +176,15 @@
         "Applied the intern's blog review to /blog/google-ads-for-real-estate (new title, setup-steps section, Data Manager API note updated), /blog/meta-ads-for-real-estate (Facebook and Instagram in title, 2 FAQs, lead destination comparison table), /blog/real-estate-marketing-trends (trend-matrix and budget-split sections), /blog/how-to-promote-a-podcast (sample-plan section), /blog/90-day-book-launch-marketing-plan (new title, launch-checklist and launch-budgets sections, inline CTA) and /blog/amazon-ads-for-authors (worked example, monthly-spend section, 2 FAQs, inline CTA).",
         "Built faqs frontmatter from the existing <details> blocks on 22 live posts that had FAQs on the page but no FAQPage schema; why-meta-ads-stop-working now mirrors 8 for 8.",
         "Published from a detached worktree on origin/main because the main checkout was 13 commits behind (site redesign)."
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "summary": "Published 2 new posts from the approved December and January plan: /blog/good-roas-meta-ads and /blog/edtech-sales-funnel.",
+      "changes": [
+        "Added /blog/good-roas-meta-ads (Performance Marketing): what a good Meta ads ROAS is for e-commerce, break-even maths from margin, benchmarks by category and order value from Triple Whale, Lebesgue and Varos, platform vs blended ROAS, attribution settings, India section, new vs returning customers. 22 source domains, independent fact-check pass. Target query 'what is a good roas for meta ads' (Google autocomplete). Feeds /services/meta-ads and /services/d2c-ecommerce-marketing.",
+        "Added /blog/edtech-sales-funnel (EdTech Marketing): the stage-by-stage funnel for learning apps and school SaaS with benchmarks (RevenueCat, Adapty, Business of Apps, company filings), freemium vs trial vs hard paywall, retention and renewal, the school and institution funnel. 30 source domains, independent fact-check pass. Target query 'high conversion sales funnel for learning apps edtech saas best practices' (Search Console: 2,379 impressions in 90 days at position 8.3). Feeds /services/edtech-marketing.",
+        "Covers generated through the Higgsfield API (Seedream 5.0 Pro edit) from existing covers as style references."
       ]
     }
   ],
@@ -1498,7 +1507,7 @@
       "template_name": "Blog Post Dynamic Router",
       "route_pattern": "/blog/[slug]",
       "data_source": "content/blog/*.mdx",
-      "total_pages_generated": 37,
+      "total_pages_generated": 39,
       "sample_urls": [
         "/blog/meta-ads-bad-quality-leads",
         "/blog/how-to-get-recommended-by-chatgpt",
@@ -1531,7 +1540,9 @@
         "/blog/meta-ads-minimum-budget",
         "/blog/meta-ads-for-real-estate",
         "/blog/google-ads-for-real-estate",
-        "/blog/real-estate-marketing-trends"
+        "/blog/real-estate-marketing-trends",
+        "/blog/good-roas-meta-ads",
+        "/blog/edtech-sales-funnel"
       ],
       "notes": "Blog post template redesigned per Blog Style Tile v1.0: centered header (category pill + read time → title → author photo/name/role + date), 900px-wide 16:9 hero image (20px radius), 680px article body using .blog-article CSS class (Inter 16px/1.75, orange markers/links/blockquotes, code blocks with language headers). Author card, inline CTA, 'Keep reading' related posts grid, newsletter CTA. Blog FAQs use <details>/<summary> HTML styled via globals.css."
     }
