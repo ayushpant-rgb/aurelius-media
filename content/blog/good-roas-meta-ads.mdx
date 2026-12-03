@@ -1,0 +1,587 @@
+---
+title: "What Is a Good ROAS on Meta Ads for E-commerce? (Benchmarks, Break-Even Maths and How to Raise Yours)"
+excerpt: "The median e-commerce brand earns 1.88x on Meta ads, which only breaks even if you keep more than 53% of each order before ad costs. Our ROAS diagnosis post explains why your number is low. This one answers the question that comes first: what number should you be aiming for? Break-even maths from your margin, current benchmarks by category and order value with their samples, why Ads Manager and your bank account disagree, and when a lower ROAS is the smarter decision."
+date: "2026-12-04"
+dateModified: "2026-12-04"
+category: "Performance Marketing"
+author: "Ayush Pant"
+authorRole: "Founder, Aurelius Media"
+featured: false
+published: true
+ogImage: "/blog/good-roas-meta-ads-cover.jpg"
+metaTitle: "What Is a Good ROAS on Meta Ads for Ecommerce?"
+metaDescription: "A good Meta ads ROAS is one above your break-even. The median store gets 1.88x. See benchmarks by category and order value, plus the break-even maths."
+keywords:
+  - what is a good roas for meta ads
+  - meta ads roas benchmark
+  - meta ads average roas
+  - how to increase roas in meta ads
+  - meta ads roas calculator
+speakable: true
+faqs:
+  - question: "What is a good ROAS for Meta ads?"
+    answer: "One that sits above your break-even ROAS, which is 1 divided by the margin you keep on an order before ad costs: 2.0x at a 50% margin, 2.5x at 40%, 3.33x at 30%. For context, the median e-commerce brand in Triple Whale's panel of 41,000+ stores earned 1.88x on Meta in the year to October 2026."
+  - question: "What is the average ROAS for Meta ads in e-commerce?"
+    answer: "Triple Whale's median across 41,000+ e-commerce brands was 1.88x for November 2025 to October 2026, with category medians from 1.09x to 2.75x. Varos data from April 2025 put the median at 2.19x. Lebesgue's 2026 medians by category and order value run from 1.59x to 4.58x. Sources that disclose no sample tend to quote higher figures."
+  - question: "How do I calculate break-even ROAS for Meta ads?"
+    answer: "Subtract every variable cost except ads (product, shipping, packaging, payment fees, discounts, returns) from your average order value, then divide what is left by the order value. That is your margin before ads. Break-even ROAS is 1 divided by it. An $80 order with $44 of variable costs leaves 45%, so break-even is 2.22x."
+  - question: "Is a 2x ROAS good on Meta ads?"
+    answer: "It depends on margin. A 2x ROAS is slightly above the 1.88x e-commerce median, so it is normal performance. It is profitable on the first order only if you keep more than 50% of each order before ad costs. At a 40% margin it loses money unless repeat purchases pay the difference back."
+  - question: "Why is my Meta ads ROAS different from my Shopify or blended ROAS?"
+    answer: "Ads Manager divides the purchase value Meta attributes to its own ads, partly modelled, by Meta spend. Blended ROAS, or MER, divides all store revenue by all ad spend. They differ because platforms claim the same orders, because MER includes organic, email and repeat revenue, and because view-through conversions never appear as ad clicks in store analytics."
+  - question: "What is a good ROAS for Meta ads in India?"
+    answer: "We found no disclosed-sample panel benchmark for Indian D2C brands. Agency-reported ranges run from roughly 1.8x to 6x by category, and they are platform numbers before returns. With cash on delivery, divide your break-even ROAS by 1 minus your RTO rate: at a 45% margin and 20% RTO, 2.22x becomes 2.78x."
+  - question: "How can I increase ROAS in Meta ads?"
+    answer: "Send purchase values and optimise for value, make sure every purchase is tracked, consolidate campaigns so ad sets leave the learning phase, replace tired creative with genuinely different concepts, improve landing page conversion, and raise order value. In India, moving cash-on-delivery orders to prepaid raises delivered ROAS without touching the ad account."
+---
+
+A good ROAS on Meta ads is any number above your break-even ROAS: 1 divided by the margin you keep on an order before ad costs. As a reference point, the median e-commerce brand earned [1.88x on Meta ads](https://www.triplewhale.com/blog/facebook-ads-benchmarks) in the year to October 2026. On a 50% margin, break-even is 2.0x.
+
+Put those two numbers side by side. The median store in the largest dataset we found that discloses its sample (41,000+ brands) sits below the break-even point of a business that keeps half of every order. Either a lot of brands are losing money on Facebook and Instagram ads, or "good ROAS" is more layered than a single multiple. Both are true.
+
+The usual answers ("aim for 3x", "4x is healthy") are borrowed from other people's margins. At Aurelius Media we would rather hand you the maths and the current data and let you set your own number.
+
+This is the companion to [Why Your Meta Ads ROAS Sucks](/blog/fix-meta-ads-roas). That post diagnoses why ROAS is low. This one answers the question that comes first: what number should you be aiming for? It draws on Meta's Business Help Centre, benchmark panels from Triple Whale, Lebesgue and Varos, incrementality research from Haus, Unicommerce's India data, and practitioners including Jon Loomer. Every figure is linked, dated and labelled with its sample where the source gives one.
+
+---
+
+## In a Nutshell
+
+- **"Good" starts with your margin, not a benchmark.** Break-even ROAS = 1 ÷ margin before ads: 3.33x at a 30% margin, 2.0x at 50%, 1.43x at 70%.
+- **The median is lower than most people think.** Triple Whale's panel of [41,000+ brands](https://www.triplewhale.com/blog/facebook-ads-benchmarks) shows a median Meta ads ROAS of 1.88x for November 2025 to October 2026, with category medians from 1.09x to 2.75x.
+- **Order value moves the range.** Lebesgue's [2026 medians](https://lebesgue.io/facebook-ads/meta-ads-benchmarks-by-industry-and-aov) at $100 to $200 AOV run from 1.82x to 4.17x depending on category.
+- **Ads Manager ROAS and blended ROAS (MER) answer different questions.** You need both, plus a new-customer number.
+- **2026 changed the counting.** Since March, [click-through attribution counts link clicks only](https://www.facebook.com/business/news/click-attribution), so Q4 2026 versus Q4 2025 inside Ads Manager is not a fair comparison.
+- **A lower ROAS is sometimes correct:** when the next dollar still returns more than break-even, or repeat purchases pay back inside your cash window.
+
+---
+
+## Table of Contents
+
+1. [What Is a Good ROAS for Meta Ads in E-commerce?](#good-roas-answer)
+2. [Why Is There No Single Good ROAS for Meta Ads?](#no-single-number)
+3. [How Do You Calculate Break-Even ROAS?](#break-even-roas)
+4. [What Is the Average Meta Ads ROAS by Industry?](#benchmarks-by-industry)
+5. [How Does Order Value Change a Good ROAS?](#benchmarks-by-aov)
+6. [Why Do Meta Ads ROAS Benchmarks Disagree?](#why-benchmarks-disagree)
+7. [What Is a Good ROAS for Meta Ads in India?](#india)
+8. [Platform ROAS vs Blended ROAS (MER): Which Number Should You Trust?](#platform-vs-blended)
+9. [How Do Attribution Settings Change Your Meta Ads ROAS?](#attribution-settings)
+10. [New-Customer ROAS vs Returning-Customer ROAS](#new-vs-returning)
+11. [What Does a Good ROAS Look Like at Launch, at Scale and for Subscription Brands?](#launch-scale-ltv)
+12. [How to Increase ROAS in Meta Ads](#raise-roas)
+13. [When Is a Lower ROAS the Right Decision?](#lower-roas)
+14. [The Bottom Line](#bottom-line)
+15. [TL;DR Cheat Sheet](#tldr)
+16. [Frequently Asked Questions](#faq)
+
+---
+
+<h2 id="good-roas-answer">What Is a Good ROAS for Meta Ads in E-commerce?</h2>
+
+A good Meta ads ROAS is one that clears your break-even ROAS with enough left over for the profit you need. For many stores that lands between 2x and 4x in Ads Manager, but that range is a rule of thumb, not a standard. Triple Whale, which publishes the range, calls it ["an oversimplification"](https://www.triplewhale.com/blog/whats-a-good-roas) in the same breath.
+
+A more useful answer has three layers:
+
+- **The floor** is your break-even ROAS: 1 ÷ margin before ads.
+- **The target** is break-even plus the profit share you need: 1 ÷ (margin − profit wanted).
+- **The context** is what stores in your category and order-value band report, which tells you whether the target is realistic on this platform.
+
+<div className="blog-stats">
+  <div className="blog-stat"><div className="blog-stat-num">1.88x</div><div className="blog-stat-label">median Meta ads ROAS, 41,000+ e-commerce brands, Nov 2025 to Oct 2026 (Triple Whale)</div></div>
+  <div className="blog-stat"><div className="blog-stat-num">53%</div><div className="blog-stat-label">margin before ads you need for 1.88x to break even (1 ÷ 1.88)</div></div>
+  <div className="blog-stat"><div className="blog-stat-num">1.09x to 2.75x</div><div className="blog-stat-label">lowest and highest category medians in the same dataset</div></div>
+  <div className="blog-stat"><div className="blog-stat-num">1.82x to 4.17x</div><div className="blog-stat-label">median range across categories at $100 to $200 AOV (Lebesgue, 2026)</div></div>
+</div>
+
+One piece of context before the maths: Meta is not the highest-ROAS channel and is not supposed to be. In Triple Whale's [channel medians](https://www.triplewhale.com/blog/whats-a-good-roas) for October 2025 to September 2026, Google Ads sat at 3.18x, Meta at 1.88x and TikTok at 1.47x. Search captures existing demand; Meta creates it. We cover the split in [Meta ads vs Google ads](/blog/meta-ads-vs-google-ads-budget).
+
+---
+
+<h2 id="no-single-number">Why Is There No Single Good ROAS for Meta Ads?</h2>
+
+Because ROAS is revenue divided by ad spend, and neither half of that fraction means the same thing in two businesses. Margin decides what a given ROAS is worth, order value shifts what is achievable, attribution settings change what gets counted, and the mix of new and returning buyers changes what the number describes.
+
+Start with what the metric is. Meta defines [purchase ROAS](https://www.facebook.com/business/help/274294333328345) as purchase conversion value divided by amount spent, and notes that statistical modelling may be used where events cannot be counted directly. The number in Ads Manager is a revenue ratio, attributed by Meta, partly estimated. It contains no information about your costs.
+
+That is how a high ROAS can lose money. Triple Whale's [worked example](https://www.triplewhale.com/blog/whats-a-good-roas): a $100 order that costs $80 in product, shipping and fees, won with $25 of ads, is a 4x ROAS and a $5 loss.
+
+The rest of this post takes those four variables in turn.
+
+---
+
+<h2 id="break-even-roas">How Do You Calculate Break-Even ROAS?</h2>
+
+Break-even ROAS is 1 divided by your margin before ads: the share of an order left after product cost, shipping, packaging, payment fees, discounts and returns. A store that keeps 40% of each order before ads breaks even at 2.5x. Below that number, every order from ads loses money on the day it is placed.
+
+<div className="blog-callout">
+  <p className="blog-callout-title">The two formulas you need</p>
+  <p><strong>Break-even ROAS = 1 ÷ margin before ads.</strong> <strong>Target ROAS = 1 ÷ (margin before ads − profit share you want after ads).</strong> Margin before ads = (order value − all variable costs except ads) ÷ order value.</p>
+</div>
+
+### A worked example
+
+Take an $80 average order value.
+
+| Line | Amount |
+|---|---|
+| Order value | $80 |
+| Product cost | −$28 |
+| Shipping and packaging | −$9 |
+| Payment fees | −$3 |
+| Discounts and returns allowance | −$4 |
+| **Left before ads** | **$36 (45%)** |
+
+Break-even ROAS = 1 ÷ 0.45 = **2.22x**. Check it: at 2.22x, ad spend per order is $80 ÷ 2.22 = $36, exactly what is left. That $36 is also your break-even cost per purchase. To keep 10% of revenue after ads, target ROAS = 1 ÷ (0.45 − 0.10) = **2.86x**.
+
+### Gross margin gives you the wrong floor
+
+Many guides use gross margin: revenue minus product cost. On the example above that is ($80 − $28) ÷ $80 = 65%, a break-even of 1.54x. The store would believe 2.0x is profitable while losing money on every order. [Consequential's analysis](https://consequential.io/blog/what-is-a-good-roas-for-a-dtc-brand) makes the same point: a gross-margin figure ignores what it costs to ship the order, take the payment and absorb returns and discounts, so the break-even it gives you is lower than the real one.
+
+### Margin to break-even ROAS table
+
+| Margin before ads | Break-even ROAS | ROAS for 10% profit after ads |
+|---|---|---|
+| 20% | 5.00x | 10.00x |
+| 25% | 4.00x | 6.67x |
+| 30% | 3.33x | 5.00x |
+| 35% | 2.86x | 4.00x |
+| 40% | 2.50x | 3.33x |
+| 45% | 2.22x | 2.86x |
+| 50% | 2.00x | 2.50x |
+| 55% | 1.82x | 2.22x |
+| 60% | 1.67x | 2.00x |
+| 65% | 1.54x | 1.82x |
+| 70% | 1.43x | 1.67x |
+| 75% | 1.33x | 1.54x |
+| 80% | 1.25x | 1.43x |
+
+Read across your own row. Below a 35% margin, the ROAS you need for a profit sits above almost every published median for Meta, so the fix is in pricing, bundles or repeat purchase, not in the ad account.
+
+### A Meta ads ROAS calculator in four steps
+
+<ol className="blog-numbered">
+<li><strong>Find your real order value</strong>
+Net revenue ÷ orders for the last 90 days, after discounts and excluding tax.</li>
+<li><strong>Add up variable costs per order</strong>
+Product, packaging, shipping, payment fees and a returns allowance. Leave out overheads and ads.</li>
+<li><strong>Divide for margin and break-even</strong>
+Margin before ads = (order value − variable costs) ÷ order value. Break-even ROAS = 1 ÷ that margin.</li>
+<li><strong>Set the target</strong>
+Target ROAS = 1 ÷ (margin − the share of revenue you need left after ads).</li>
+</ol>
+
+Two adjustments. If you sell into the UK, France, Italy, Spain, Austria or Türkiye, Meta's [location fees](https://www.facebook.com/business/help/1238737454289085) of 2% to 5% have applied since 1 July 2026 as their own invoice line, so add them to ad cost (details in our [Meta ads updates tracker](/blog/meta-ads-updates)). And if you ship cash on delivery, use the returns adjustment in the [India section](#india).
+
+<div className="blog-tip">
+<div className="blog-tip-title">WATCH THE WORDS "BREAK EVEN" IN ADS MANAGER</div>
+
+Meta's guidance on ROAS goals describes [a goal of 1.00 as break even](https://www.facebook.com/business/help/288309751798466): spend $100, get about $100 in purchase value. That is break-even for the ad account, where the product costs nothing. Your break-even comes from your margin.
+
+</div>
+
+---
+
+<h2 id="benchmarks-by-industry">What Is the Average Meta Ads ROAS by Industry?</h2>
+
+The median Meta ads ROAS across e-commerce was 1.88x for November 2025 to October 2026, according to [Triple Whale's benchmark](https://www.triplewhale.com/blog/facebook-ads-benchmarks) of more than 41,000 brands, published on 18 November 2026. By category, medians run from 1.09x for media and publishing to 2.75x for automotive.
+
+The table pairs each category's median ROAS with its median order value from the same dataset. The last column is our own arithmetic: the margin before ads a store needs for that ROAS to break even (1 ÷ ROAS).
+
+| Category | Median ROAS | Median AOV | Margin needed to break even |
+|---|---|---|---|
+| Automotive | 2.75x | $110.84 | 36% |
+| Sports and outdoors | 2.38x | $116.00 | 42% |
+| Home and garden | 2.29x | $114.14 | 44% |
+| Baby | 2.27x | $69.88 | 44% |
+| Apparel and accessories | 2.26x | $88.60 | 44% |
+| Travel accessories and luggage | 2.21x | $121.81 | 45% |
+| Lifestyle and boutique | 2.07x | $67.79 | 48% |
+| Toys, art and collectibles | 1.99x | $71.01 | 50% |
+| Electronics | 1.98x | $110.65 | 51% |
+| Medical devices and equipment | 1.69x | $90.02 | 59% |
+| Books and music | 1.64x | $52.92 | 61% |
+| Food and beverage | 1.61x | $65.26 | 62% |
+| Pets and animals | 1.58x | $60.37 | 63% |
+| Beauty | 1.53x | $62.15 | 65% |
+| Health and wellness | 1.42x | $62.52 | 70% |
+| E-learning and online courses | 1.21x | $36.96 | 83% |
+| Media and publishing | 1.09x | $45.55 | 92% |
+
+**Category medians sit closer together than the headline numbers online suggest.** Physical-product categories fall between roughly 1.4x and 2.75x. A quoted category median of 4x on Meta deserves one question before you believe it: how many accounts is it based on?
+
+**The lowest-ROAS categories include the repeat-purchase ones.** Beauty, health and wellness, food and beverage, and pets all sit near or below 1.6x. Several of them include products customers reorder: a [By the Numbers study](https://www.bythenumbersapp.com/blog/repeat-purchase-rate) of 1,326 Shopify stores (September 2025 to August 2026) found a median 12-month repeat purchase rate of 30.9% for health food and supplements and 31.7% for coffee and tea, against 18.1% overall (general wellness was lower, at 15.9%). Our reading: brands with that kind of reorder rate can run at a first-order ROAS that would sink a one-time-purchase store, because later orders carry the profit.
+
+**Costs rose while ROAS held.** Median CPM rose 13.64% to $15.72 while median ROAS moved from 1.85x to 1.88x.
+
+Varos data updated in April 2025, [published via WhatConverts](https://www.whatconverts.com/blog/what-is-a-good-roas/), puts the overall Facebook ads median at 2.19x. On consumables the two agree closely: Varos has beauty at 1.57x and food and beverage at 1.69x. On home goods they do not: Varos lists furniture at 4.67x against Triple Whale's 2.29x for home and garden.
+
+---
+
+<h2 id="benchmarks-by-aov">How Does Order Value Change a Good ROAS?</h2>
+
+Higher order values generally support a higher ROAS, because one conversion returns more revenue for the same click cost, but the pattern is not a straight line. In Lebesgue's 2026 medians, most categories peak in the $100 to $200 band, and several fall back above $200 as conversion rates drop and buying cycles lengthen.
+
+[Lebesgue's benchmark](https://lebesgue.io/facebook-ads/meta-ads-benchmarks-by-industry-and-aov), published on 7 September 2026, reports median Meta ads ROAS across eight categories and four AOV bands. The post does not state the number of stores or the period covered, so treat it as directional.
+
+| Category | Under $50 | $50 to $100 | $100 to $200 | $200+ |
+|---|---|---|---|---|
+| Beauty and wellness | 1.78x | 1.67x | 2.44x | 1.63x |
+| Electronics and gaming | 1.98x | 2.67x | 3.25x | 2.76x |
+| Fashion | 2.20x | 3.48x | 3.63x | 2.68x |
+| Fitness and outdoors | 1.88x | 2.60x | 3.12x | 3.17x |
+| Food, beverage and pet | 2.00x | 2.95x | 1.82x | 2.76x |
+| Home and lifestyle | 2.06x | 2.91x | 4.17x | 4.58x |
+| Jewellery and accessories | 1.88x | 2.82x | 3.49x | 1.83x |
+| Services and other | 1.59x | 2.56x | 3.92x | 2.86x |
+
+The mechanism shows in Lebesgue's other metrics. In fashion, customer acquisition cost rises from $15.37 below $50 AOV to $75.50 above $200, while conversion rate falls from 2.18% to 1.06%. A pricier product costs more to sell, yet ROAS still improves, up to a point.
+
+Polar Analytics shows the same direction across paid channels generally (not Meta only). Its [live benchmark](https://www.polaranalytics.com/ecommerce-benchmarks) of 4,000+ Shopify brands, last updated 24 November 2026, reports 2.00x ROAS for brands under $50 AOV against 7.62x for brands above $1,000.
+
+In practice: under $50 AOV, expect a ROAS near 2x and lean on bundles or repeat purchase to make the maths work. Between $50 and $200, most category medians are at their strongest. Above $200, judge on cost per purchase over a longer window as well, because fewer conversions mean noisier weekly numbers.
+
+---
+
+<h2 id="why-benchmarks-disagree">Why Do Meta Ads ROAS Benchmarks Disagree?</h2>
+
+Published figures for a "good" Meta ads ROAS range from under 2x to nearly 4x because they measure different things: medians versus averages, e-commerce only versus all industries, platform-reported versus store-reported revenue, and different attribution settings and periods. The sources that disclose their sample cluster at the low end.
+
+| Source | Figure | Sample and period | What it is |
+|---|---|---|---|
+| [Triple Whale](https://www.triplewhale.com/blog/facebook-ads-benchmarks) | 1.88x | 41,000+ e-commerce brands, Nov 2025 to Oct 2026 | Median, Meta ads |
+| Varos, via [WhatConverts](https://www.whatconverts.com/blog/what-is-a-good-roas/) | 2.19x | Industries including services and SaaS, April 2025 | Median, Facebook ads |
+| [Lebesgue](https://lebesgue.io/facebook-ads/meta-ads-benchmarks-by-industry-and-aov) | 1.59x to 4.58x | Not stated, published Sep 2026 | Medians by category and AOV |
+| [Polar Analytics](https://www.polaranalytics.com/ecommerce-benchmarks) | 3.14x | 4,000+ Shopify brands, 24 Nov 2026 | Median new-customer ROAS, not Meta only |
+| [AAA Digital](https://aaadigital.marketing/blog/d2c-roas-benchmarks-india/) (India) | 1.8x to 6.0x | An agency's own accounts, Nov 2026 | Ranges, platform-reported |
+
+Mako Metrics ran a similar reconciliation and [found a pattern](https://makometrics.com/blog/facebook-ads-roas-benchmark): of six published figures between 1.86x and 3.71x, the three that disclosed a sample landed between 1.86x and 2.19x, and the three that did not landed between 2.5x and 3.71x.
+
+Three rules for using any benchmark. Check for a sample and a period: no sample, no weight. Match the statistic and the measurement: a median of platform-reported ROAS is not comparable with an average, or with your Shopify-side number. And match the business: use your category and AOV band, and remember a benchmark tells you what others get, not what you need.
+
+---
+
+<h2 id="india">What Is a Good ROAS for Meta Ads in India?</h2>
+
+For Indian D2C stores the same rule applies (beat your break-even), with one extra step: cash on delivery. Orders that are returned to origin still count as purchases in Ads Manager, so reported ROAS overstates delivered revenue. Divide your break-even ROAS by 1 minus your RTO rate to get the number you need to see in the dashboard.
+
+### What the published India numbers say
+
+We could not find a disclosed-sample panel benchmark for Indian brands. What exists are agency-reported ranges, and they disagree.
+
+AAA Digital's [November 2026 summary](https://aaadigital.marketing/blog/d2c-roas-benchmarks-india/), built from the accounts it manages, gives these Meta ROAS ranges alongside cash-on-delivery share and RTO:
+
+| Category | Meta ROAS range | Average COD share | Average RTO |
+|---|---|---|---|
+| Fashion and apparel | 2.8x-4.2x | 50-60% | 20-30% |
+| Beauty and personal care | 3.0x-5.0x | 38-48% | 14-20% |
+| Health and supplements | 3.5x-6.0x | 40-50% | 15-22% |
+| Electronics | 2.2x-3.8x | 35-45% | 10-16% |
+
+The agency states plainly that these are platform-reported numbers. Unikqo's [October 2026 guide](https://unikqo.com/good-roas-meta-ads-benchmarks-india/) is more conservative: 1.2x to 2x on cold prospecting in a brand's first 30 to 60 days, with a blended 2x to 3x described as often enough to grow on.
+
+The AAA ranges run above the panel medians earlier in this post. We would not read that as "Meta works better in India": they are ranges from managed accounts, not panel medians, and they are counted before returns.
+
+### The RTO adjustment
+
+The returns problem is measurable. Unicommerce's [India D2C Report 2026](https://unicommerce.com/india-d2c-report-2026-april/), built on 6,000+ D2C brands and 410 million+ shipments, shows RTO at 39.2% at the November 2025 festive peak, falling to 21.0% by March 2026 for brands that fixed their operations. In the festive quarter, COD orders came back at 58% against under 15% for prepaid.
+
+Here is what that does to break-even (our arithmetic).
+
+| Line | Amount |
+|---|---|
+| Order value | ₹1,500 |
+| Product cost | −₹540 |
+| Shipping and packaging | −₹130 |
+| Payment and COD handling | −₹45 |
+| Discounts and returns allowance | −₹110 |
+| **Left before ads** | **₹675 (45%)** |
+
+Break-even ROAS on delivered orders = 1 ÷ 0.45 = 2.22x. But Ads Manager counts orders placed. If 20% of them never get delivered:
+
+**RTO-adjusted break-even ROAS = 1 ÷ (margin × (1 − RTO rate)) = 1 ÷ (0.45 × 0.80) = 2.78x.**
+
+At 30% RTO it is 3.17x, before the two-way shipping on each returned parcel. Run the other way, a 3.5x ROAS in Ads Manager with 25% RTO is 2.63x on delivered revenue (3.5 × 0.75).
+
+The practical consequence: for a COD-heavy store, moving buyers to prepaid is a ROAS lever that has nothing to do with the ad account.
+
+---
+
+<h2 id="platform-vs-blended">Platform ROAS vs Blended ROAS (MER): Which Number Should You Trust?</h2>
+
+Trust neither alone. Platform ROAS is Meta's attributed, partly modelled view of revenue from its own ads, and it is the right tool for comparing campaigns inside Meta. Blended ROAS, usually called MER, is total store revenue divided by total ad spend, and it tells you whether marketing as a whole is paying. They answer different questions.
+
+| Metric | Formula | Good for | Blind spot |
+|---|---|---|---|
+| **Platform ROAS** | Meta-attributed purchase value ÷ Meta spend | Comparing campaigns and ads inside Meta | Other platforms claim the same orders |
+| **MER (blended ROAS)** | Total revenue ÷ total ad spend | Judging total marketing efficiency | Cannot say which channel did the work |
+| **aMER (new-customer ROAS)** | New-customer revenue ÷ total ad spend | Judging acquisition | Needs clean new-versus-returning data |
+
+Common Thread Collective's [MER guide](https://commonthreadco.com/blogs/coachs-corner/marketing-efficiency-ratio-mer-ecommerce-rating) (2022) describes MER as a north-star metric, not a guide to ad-level decisions. Shopify's [example](https://www.shopify.com/blog/marketing-efficiency-ratio): $200,000 in revenue on $50,000 of marketing spend is a MER of 4.
+
+### Why the two numbers differ
+
+- **Overlap.** Meta and Google can both claim the same order, so platform totals usually exceed what the store booked.
+- **Halo.** Someone sees a Meta ad, searches the brand later and buys through organic or email. Northbeam [illustrates this](https://www.northbeam.io/blog/marketing-efficiency-ratio-mer-roas) with a brand showing 2.0 ROAS in Ads Manager and a 3.5 MER.
+- **Revenue ads did not cause.** MER includes repeat customers, email and direct traffic, so a store with a loyal base has a flattering MER whatever its ads are doing.
+
+### Is Meta's own number inflated?
+
+Less than the folklore says, on average, and it depends which layer you look at. Haus analysed [640 Meta incrementality experiments](https://www.haus.io/blog/the-meta-report-lessons-from-640-haus-incrementality-experiments) run since the start of 2024 and found that, in account-wide tests, Meta drove an average 19% lift to brands' primary KPI. For advertisers reading click-only results, Meta's 7-day click reporting under-counted incrementality by 15% on average for direct-to-consumer sales. The contested layer is view-through, which Jon Loomer calls ["the most likely source of inflated results"](https://www.jonloomer.com/meta-ads-attribution-2026/), particularly in remarketing. Measure your own gap.
+
+### What is a good MER?
+
+Sources disagree here too. Northbeam says a good MER ["often falls around 5.0 or higher"](https://www.northbeam.io/blog/marketing-efficiency-ratio-mer-roas). Eightx's [analysis of FY25 filings](https://eightx.co/blog/average-mer-by-ecommerce-vertical) found nine public DTC brands ranging from 2.55x to 19.07x and suggests roughly 3.0x to 5.0x for $5M to $50M brands. As with ROAS, your floor comes from your margin.
+
+Our working setup is three numbers on one page, reviewed weekly: Ads Manager ROAS on 7-day click (to manage campaigns), MER (to manage the budget), and new-customer revenue over total spend (to manage growth).
+
+---
+
+<h2 id="attribution-settings">How Do Attribution Settings Change Your Meta Ads ROAS?</h2>
+
+Your attribution setting decides which purchases Meta credits to an ad, so it changes reported ROAS without changing a single sale. The default credits purchases within 7 days of a link click, 1 day of an engagement and 1 day of a view. Tighten it to 1-day click and the same campaign reports fewer conversions and a lower ROAS.
+
+Meta's [attribution documentation](https://www.facebook.com/business/help/460276478298895) defines the current options for website conversions:
+
+| Setting | What it counts | Effect on reported ROAS |
+|---|---|---|
+| **7-day click** | Purchases within 7 days of a link click | The reference most benchmarks assume |
+| **1-day click** | Purchases within 1 day of a link click | Lower: a subset of 7-day click |
+| **1-day engage-through** | Purchases within 1 day of a non-link click (like, share, save) or a 5-second video play | Adds conversions, mostly on video |
+| **1-day view** | Purchases within 1 day of an impression with no click | Adds the most contested conversions |
+
+Jon Loomer's [March 2026 breakdown](https://www.jonloomer.com/meta-ads-attribution-2026/) recommends keeping the default 7-day click for purchases and removing view-through when the audience is remarketing.
+
+### What changed in 2026
+
+Three changes mean this year's ROAS is not counted the way last year's was. Our [Meta ads updates tracker](/blog/meta-ads-updates) has the full timeline; the parts that touch ROAS are:
+
+- **12 January:** the Ads Insights API [stopped returning 7-day view and 28-day view windows](https://developers.facebook.com/blog/post/2025/10/16/ads-insights-api-metric-availability-updates/).
+- **3 March:** Meta announced that [click-through attribution counts link clicks only](https://www.facebook.com/business/news/click-attribution) for website and in-store conversions. Purchases after a like, share or save moved into a new category, engage-through attribution. Billing did not change.
+- **Same announcement:** Meta confirmed that an engaged view for video now starts at 5 seconds, down from 10. Its reasoning is that 46% of online purchase conversions with Reels happen within the first 2 seconds of attention. The announcement gives no start date for this part, and Jon Loomer [showed the 5-second threshold](https://www.jonloomer.com/qvt/engaged-view-attribution-changes/) already appearing in Ads Manager in October 2025, so part of Q4 2025 was probably counted this way too.
+
+The net effect differs by account: click-through ROAS can fall because social clicks no longer count, while video-heavy accounts can report more engaged views. Either way, no real sale moved.
+
+<div className="blog-callout">
+  <p className="blog-callout-title">Do not compare this Q4 with last Q4 inside Ads Manager</p>
+  <p>Q4 2025 counted any click as click-through. Q4 2026 counts link clicks only and moves likes, shares and saves into engage-through. For year-on-year comparisons use store revenue, new customers and MER.</p>
+</div>
+
+To see the difference in your own account, use Meta's [Compare attribution settings](https://www.facebook.com/business/help/654970342692714) feature, which shows 1-day view, 1-day click, 7-day click and 28-day click side by side. The size of the view column tells you how much of your ROAS rests on impressions.
+
+### Incremental attribution
+
+Meta also offers an [incremental attribution model](https://www.facebook.com/business/help/2366718460372682) that reports only conversions its models predict were caused by an ad. In Meta's [own example](https://www.facebook.com/business/help/1271619100603114), a campaign with 100 conversions under standard attribution shows 70 under incremental, so ROAS reads lower by design.
+
+Meta's CFO said on the Q4 2025 earnings call that its latest model was driving [24% more incremental conversions](https://ppc.land/metas-ad-business-hits-record-58b-as-ai-drives-conversion-gains/) than standard attribution, as reported in January 2026. Independent testing started out less emphatic: in Haus's 2025 report it beat standard settings [43% of the time](https://www.haus.io/blog/the-meta-report-lessons-from-640-haus-incrementality-experiments), on a limited sample. Haus [re-ran the analysis in July 2026](https://www.haus.io/blog/is-metas-incremental-attribution-outperforming-standard-attribution-what-the-data-shows) and found the result had reversed: in tests from July 2025 to June 2026, optimising to incremental attribution returned a pooled 1.26x of the incremental return of standard attribution, though only 1.02x for brands that also sell outside their own site. Worth a test, not a rebuild.
+
+---
+
+<h2 id="new-vs-returning">New-Customer ROAS vs Returning-Customer ROAS</h2>
+
+Blended ROAS mixes two different things: revenue from people buying for the first time and revenue from customers who would probably have bought again anyway. New-customer ROAS (nROAS) counts only first-time buyers' revenue over spend. It is almost always lower than the blended figure, and it is the number that tells you whether ads are growing the business.
+
+The returning share is easy to underestimate. In adtribute's [panel of D2C brands](https://www.adtribute.io/glossary/new-vs-returning-customers), first-time customers placed 46.26% of orders at the median brand in October 2026. More than half of orders came from people who had bought before.
+
+That is why retargeting always looks better. Data from [Focus Digital](https://focus-digital.co/facebook-ads-average-roas/) (April 2025, 5,000+ companies across all industries, with Varos among its listed sources) shows a median ROAS of 3.61x on retargeting against 2.11x on prospecting. The question is how much of that revenue needed an ad.
+
+Northbeam's media strategy team [puts it bluntly](https://themediabuyer.northbeam.io/p/how-to-scale-your-ads-for-maximum-profitability-according-to-northbeam): when you switch reporting to new customers only, expect reported ROAS to drop sharply (its example is a halving), and warn stakeholders first.
+
+How to get the split:
+
+- **In Ads Manager:** define your engaged audience and existing customers in advertising settings, then use Meta's [audience segments breakdown](https://www.facebook.com/business/help/424052537147870) to see new, engaged and existing customers separately.
+- **In campaign setup:** Customer Lifecycle Strategy, open to all advertisers since October 2026, lets you mark a campaign as acquisition (see our [updates tracker](/blog/meta-ads-updates)).
+- **In your store:** new-customer revenue ÷ total ad spend, which Common Thread Collective calls [aMER](https://commonthreadco.com/blogs/coachs-corner/marketing-efficiency-ratio-mer-ecommerce-rating). No ad platform reports it natively.
+
+<div className="blog-tip">
+<div className="blog-tip-title">WHICH BREAK-EVEN APPLIES TO WHICH NUMBER</div>
+
+Hold new-customer ROAS against your break-even. Hold returning-customer campaigns to a much higher bar, because a share of that revenue would have arrived through email or a direct visit for free.
+
+</div>
+
+---
+
+<h2 id="launch-scale-ltv">What Does a Good ROAS Look Like at Launch, at Scale and for Subscription Brands?</h2>
+
+"Good" depends on the stage. At launch, good means trending toward break-even while the account gathers data. At steady state it means beating target ROAS on new-customer revenue. At scale it means the next dollar still returns more than break-even. For subscription and repeat-purchase brands, first-order ROAS can sit below break-even if payback arrives soon enough.
+
+| Stage | Number to watch | What good looks like |
+|---|---|---|
+| **Launch** | Weekly ROAS | Closing the gap to break-even |
+| **Steady state** | New-customer ROAS, MER | Above target ROAS |
+| **Scaling** | Marginal ROAS | Above break-even on each budget step |
+| **Subscription or repeat purchase** | LTV break-even ROAS, payback period | Paid back inside your cash window |
+
+### At launch
+
+Meta's [learning phase guidance](https://www.facebook.com/business/help/112167992830700) says ad sets in learning are less stable and usually have a higher cost per result, and typically exit after about 50 results in a week. Its [ROAS goal best practices](https://www.facebook.com/business/help/288309751798466) add that an account with no history should run without a ROAS goal for at least two weeks and use the result as its starting point.
+
+What we would hold a launch to: is weekly ROAS closing the gap to break-even, and is there enough budget for the account to learn at all? Our [Meta ads minimum budget guide](/blog/meta-ads-minimum-budget) covers the second question, and [why Meta ads stop working after a few days](/blog/why-meta-ads-stop-working) explains why the first days of a new ad flatter it.
+
+### At scale
+
+ROAS falls as spend rises, because the first dollars reach the people most likely to buy. The metric that matters is marginal ROAS: the extra revenue from the last step of budget divided by that step. [Plaid Testing's explainer](https://plaidtesting.com/blog/marginal-roas/) gives the cleanest illustration: two campaigns can share an average ROAS of 3.0 while one returns 2.8 on its next dollar and the other 1.2. Common Thread Collective's [sample dataset](https://commonthreadco.com/blogs/coachs-corner/marketing-efficiency-ratio-mer-ecommerce-rating) shows the cost of ignoring it: a blended figure that appears to support $110,000 a month while every dollar above $60,000 loses money.
+
+At scale, a good ROAS is one where the marginal number is still above break-even. Northbeam's [scaling process](https://themediabuyer.northbeam.io/p/how-to-scale-your-ads-for-maximum-profitability-according-to-northbeam) recommends 10% budget steps for this reason.
+
+### For subscription and repeat-purchase brands
+
+If customers reorder, the first order is not the whole return.
+
+**LTV break-even first-order ROAS = 1 ÷ (margin before ads × LTV multiple)**, where the LTV multiple is revenue per customer over your chosen window divided by first-order revenue.
+
+Example: a hypothetical supplement brand with a 60% margin breaks even on the first order at 1.67x. If the average customer spends 2.5 times their first order within 12 months, break-even over that window is 1 ÷ (0.60 × 2.5) = 0.67x. A 1.3x first-order ROAS, which looks like a loss, is profitable over the year.
+
+Three cautions before you treat that as a licence to spend.
+
+- **Use observed repeat behaviour, not hope.** The median 12-month repeat purchase rate across 1,326 Shopify stores is [18.1%](https://www.bythenumbersapp.com/blog/repeat-purchase-rate), and above 28.2% puts a store in the top quarter.
+- **Mind the payback period.** A first-order loss is a loan to your customers, and your cash has to survive until it comes back.
+- **Do not borrow SaaS ratios uncritically.** The familiar 3:1 lifetime value to acquisition cost rule comes from subscription software, and [no equivalent e-commerce study](https://www.wittelsbach.ai/blog/good-ltv-to-cac-ratio-for-ecommerce/) appears to exist.
+
+AAA Digital's India table shows the effect: subscription boxes at 1.8x-3.5x on the first order and [4.5x-8.5x on a six-month basis](https://aaadigital.marketing/blog/d2c-roas-benchmarks-india/), by that agency's numbers.
+
+---
+
+<h2 id="raise-roas">How to Increase ROAS in Meta Ads</h2>
+
+ROAS rises when order value goes up, conversion rate goes up, or cost per click comes down, and when Meta is told accurately what a purchase is worth. In practice that means six levers: value signals, tracking, structure, creative, landing page and offer. Work on them in that order, because the early ones make the later ones measurable.
+
+The full diagnosis is in [Why Your Meta Ads ROAS Sucks](/blog/fix-meta-ads-roas).
+
+1. **Send purchase values and optimise for value.** Meta's [own example](https://www.facebook.com/business/help/296463804090290): a $200 budget optimised for number of purchases gets 4 purchases worth $250 (ROAS 1.25), while the same budget optimised for value gets 3 purchases worth $500 (ROAS 2.5). Meta recommends 50+ conversions a week and a test of at least three weeks.
+2. **Count every purchase.** Pixel plus Conversions API, deduplicated, with values in the right currency.
+3. **Consolidate.** Meta says [ROAS goal bidding](https://www.facebook.com/business/help/1113453135474912) works best at 50 to 100 conversions a week per ad set.
+4. **Replace creative with different concepts, not more variations.** We cover the structure in [why Meta ads stop working](/blog/why-meta-ads-stop-working).
+5. **Fix the page the click lands on.** Conversion rate multiplies everything upstream of it.
+6. **Raise what an order is worth.** Bundles, free-shipping thresholds, and in India a prepaid incentive that cuts RTO.
+
+<div className="blog-compare">
+<div className="blog-compare-dont">
+
+#### ✕ Setting a ROAS target the common way
+
+- Pick 3x or 4x because a blog or a pitch deck said so.
+- Read it off the default Ads Manager column, views included.
+- Apply one target to prospecting and remarketing alike.
+- Cut spend the week ROAS dips below the target.
+
+</div>
+<div className="blog-compare-do">
+
+#### ✓ Setting it from your own numbers
+
+- Calculate break-even from margin after all variable costs.
+- Read 7-day click, with views and engagement in separate columns.
+- Hold new-customer campaigns to break-even, remarketing to a higher bar.
+- Check MER and marginal ROAS before changing budget.
+
+</div>
+</div>
+
+<div className="blog-inline-cta">
+<p className="blog-inline-cta-title">Not sure whether your Meta ads ROAS is good, or just looks good?</p>
+<p className="blog-inline-cta-desc">We'll work out your break-even ROAS with you, read your account on 7-day click, view-through and new-customer splits, and tell you where you stand against your category and order value. Free, 15 minutes.</p>
+<a href="https://cal.com/aureliusmedia/15min" target="_blank" rel="noopener noreferrer" className="blog-inline-cta-btn">Book a Free Meta Ads ROAS Check →</a>
+</div>
+
+---
+
+<h2 id="lower-roas">When Is a Lower ROAS the Right Decision?</h2>
+
+A lower ROAS is the right decision when it buys more total profit, more new customers who will reorder, or sales you can measure outside your own store. ROAS is a ratio, and businesses bank currency. The highest-ROAS version of an account is usually a small one living off its warmest audience.
+
+### When more spend at a lower ROAS makes more money
+
+An illustration with invented round numbers, for a hypothetical store with a 50% margin before ads (break-even 2.0x):
+
+| Monthly spend | ROAS | Revenue | Margin less ad spend | Marginal ROAS of the last step |
+|---|---|---|---|---|
+| $10,000 | 4.0x | $40,000 | $10,000 | n/a |
+| $30,000 | 2.8x | $84,000 | $12,000 | 2.2x |
+| $50,000 | 2.3x | $115,000 | $7,500 | 1.55x |
+
+Moving from $10,000 to $30,000 cuts ROAS from 4.0x to 2.8x and adds $2,000 of monthly profit, because the extra $20,000 returned 2.2x, above break-even. Moving on to $50,000 still shows an average ROAS above break-even (2.3x), yet profit falls, because the last $20,000 returned only 1.55x. Keep adding budget while marginal ROAS is above break-even, and stop when it is not.
+
+### Other good reasons to accept a lower number
+
+- **You are buying new customers who reorder.** A 1.6x prospecting campaign can be worth more than a 5x remarketing campaign selling to your email list.
+- **You sell in more than one place.** Haus found that for brands doing at least a quarter of their business outside their own site, about [32% of Meta's impact](https://www.haus.io/blog/the-meta-report-lessons-from-640-haus-incrementality-experiments) landed on those other channels. For such a brand, a store-only break-even of 2.5x is closer to 1.7x once the other channels are counted (2.5 × 0.68), if those sales carry a similar margin. Haus measured incremental sales, not Ads Manager ROAS, so read this as a direction and not a precise target.
+- **A ROAS goal is throttling you.** Meta is explicit that [ROAS goal bidding](https://www.facebook.com/business/help/1113453135474912) may spend less than your budget to protect the target. If you are profitable and under-spending, the goal is too high; Meta's [best-practice advice](https://www.facebook.com/business/help/288309751798466) is to lower it by 5% to 10% as a starting point.
+
+A lower ROAS is the wrong call when marginal ROAS is below break-even, when the lifetime value you are counting on has not shown up in your own cohorts, or when cash cannot carry the payback period.
+
+---
+
+<h2 id="bottom-line">The Bottom Line</h2>
+
+There is no universal good ROAS for Meta ads, but there is a correct one for your store, and you can calculate it this afternoon. Start with margin after every variable cost. Divide 1 by it for your floor. Subtract the profit you need and divide again for your target. Only then look at what other stores report.
+
+When you do, the picture is sober: a median of 1.88x across 41,000+ e-commerce brands and category medians between roughly 1.1x and 2.75x. Figures well above that usually come without a sample. For Indian stores, the Ads Manager number has to be discounted for returns before it means anything.
+
+If your number is below break-even and you want to know why, start with the [ROAS diagnosis](/blog/fix-meta-ads-roas). If you would rather have a team set the targets and run the account against them, that is what Aurelius Media's [Meta ads management](/services/meta-ads) and [D2C and e-commerce marketing](/services/d2c-ecommerce-marketing) services do, or you can [get in touch](/contact).
+
+---
+
+<h2 id="tldr">TL;DR Cheat Sheet</h2>
+
+- **Good ROAS = above your break-even.** Break-even ROAS = 1 ÷ margin before ads. Target ROAS = 1 ÷ (margin − profit wanted).
+- **Quick reference:** 30% margin = 3.33x, 40% = 2.5x, 50% = 2.0x, 60% = 1.67x, 70% = 1.43x. Use margin after all variable costs, not gross margin.
+- **Median Meta ads ROAS: 1.88x** (Triple Whale, 41,000+ brands, Nov 2025 to Oct 2026). Category medians: 1.09x to 2.75x.
+- **India:** RTO-adjusted break-even = 1 ÷ (margin × (1 − RTO rate)). At 45% margin and 20% RTO: 2.78x, not 2.22x.
+- **Three numbers weekly:** Ads Manager ROAS (7-day click), MER, new-customer ROAS.
+- **Attribution:** default is 7-day click, 1-day engage-through, 1-day view. Since March 2026 click-through means link clicks only.
+- **Stage matters:** launch = trending to break-even; scale = marginal ROAS above break-even; subscription = 1 ÷ (margin × LTV multiple), with payback inside your cash window.
+
+---
+
+<h2 id="faq">Frequently Asked Questions</h2>
+
+<details>
+<summary>What is a good ROAS for Meta ads?</summary>
+
+One that sits above your break-even ROAS, which is 1 divided by the margin you keep on an order before ad costs: 2.0x at a 50% margin, 2.5x at 40%, 3.33x at 30%. For context, the median e-commerce brand in Triple Whale's panel of 41,000+ stores earned 1.88x on Meta in the year to October 2026.
+
+</details>
+
+<details>
+<summary>What is the average ROAS for Meta ads in e-commerce?</summary>
+
+Triple Whale's median across 41,000+ e-commerce brands was 1.88x for November 2025 to October 2026, with category medians from 1.09x to 2.75x. Varos data from April 2025 put the median at 2.19x. Lebesgue's 2026 medians by category and order value run from 1.59x to 4.58x. Sources that disclose no sample tend to quote higher figures.
+
+</details>
+
+<details>
+<summary>How do I calculate break-even ROAS for Meta ads?</summary>
+
+Subtract every variable cost except ads (product, shipping, packaging, payment fees, discounts, returns) from your average order value, then divide what is left by the order value. That is your margin before ads. Break-even ROAS is 1 divided by it. An $80 order with $44 of variable costs leaves 45%, so break-even is 2.22x.
+
+</details>
+
+<details>
+<summary>Is a 2x ROAS good on Meta ads?</summary>
+
+It depends on margin. A 2x ROAS is slightly above the 1.88x e-commerce median, so it is normal performance. It is profitable on the first order only if you keep more than 50% of each order before ad costs. At a 40% margin it loses money unless repeat purchases pay the difference back.
+
+</details>
+
+<details>
+<summary>Why is my Meta ads ROAS different from my Shopify or blended ROAS?</summary>
+
+Ads Manager divides the purchase value Meta attributes to its own ads, partly modelled, by Meta spend. Blended ROAS, or MER, divides all store revenue by all ad spend. They differ because platforms claim the same orders, because MER includes organic, email and repeat revenue, and because view-through conversions never appear as ad clicks in store analytics.
+
+</details>
+
+<details>
+<summary>What is a good ROAS for Meta ads in India?</summary>
+
+We found no disclosed-sample panel benchmark for Indian D2C brands. Agency-reported ranges run from roughly 1.8x to 6x by category, and they are platform numbers before returns. With cash on delivery, divide your break-even ROAS by 1 minus your RTO rate: at a 45% margin and 20% RTO, 2.22x becomes 2.78x.
+
+</details>
+
+<details>
+<summary>How can I increase ROAS in Meta ads?</summary>
+
+Send purchase values and optimise for value, make sure every purchase is tracked, consolidate campaigns so ad sets leave the learning phase, replace tired creative with genuinely different concepts, improve landing page conversion, and raise order value. In India, moving cash-on-delivery orders to prepaid raises delivered ROAS without touching the ad account.
+
+</details>
