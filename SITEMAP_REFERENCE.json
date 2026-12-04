@@ -1,6 +1,6 @@
 {
   "last_updated": "2026-12-04",
-  "total_pages": 86,
+  "total_pages": 87,
   "architecture_rules": {
     "blog_images": {
       "rule": "ogImage in MDX frontmatter MUST be a relative path starting with /. Never use absolute URLs (https://www.aureliusmedia.co/...) in ogImage frontmatter.",
@@ -192,6 +192,13 @@
       "summary": "Published /blog/meta-ads-for-authors, the third post of the December and January plan.",
       "changes": [
         "Added /blog/meta-ads-for-authors (Book Marketing): whether Meta ads pay for books, royalty and break-even maths, where to send the click, Amazon Attribution limits, campaign setup, creative, budgets, cost-per-click figures from named practitioners, Meta vs Amazon vs BookBub ads, and the December 2026 Kindle changes for India. 16 source domains, independent fact-check with the three Amazon platform claims confirmed on KDP help pages. Target query 'facebook ads for authors' (Google autocomplete). Feeds /services/book-marketing and /services/meta-ads. Cover via the Higgsfield API."
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "summary": "Published /blog/podcast-marketing-services-cost, the fourth post of the December and January plan.",
+      "changes": [
+        "Added /blog/podcast-marketing-services-cost (Podcast Marketing): the seven jobs podcast marketing services cover, published prices from 27 named agencies, freelancers and promotion platforms read on 4 December 2026, what moves the price, red flags, and when hiring is worth it. 42 source domains, independent fact-check with every named price confirmed on the company's own page. No agency ranking and no Aurelius prices or results. Target query 'podcast marketing services' (Google autocomplete). Feeds /services/podcast-marketing. Cover via the Higgsfield API."
       ]
     }
   ],
@@ -1514,7 +1521,7 @@
       "template_name": "Blog Post Dynamic Router",
       "route_pattern": "/blog/[slug]",
       "data_source": "content/blog/*.mdx",
-      "total_pages_generated": 40,
+      "total_pages_generated": 41,
       "sample_urls": [
         "/blog/meta-ads-bad-quality-leads",
         "/blog/how-to-get-recommended-by-chatgpt",
@@ -1550,7 +1557,8 @@
         "/blog/real-estate-marketing-trends",
         "/blog/good-roas-meta-ads",
         "/blog/edtech-sales-funnel",
-        "/blog/meta-ads-for-authors"
+        "/blog/meta-ads-for-authors",
+        "/blog/podcast-marketing-services-cost"
       ],
       "notes": "Blog post template redesigned per Blog Style Tile v1.0: centered header (category pill + read time → title → author photo/name/role + date), 900px-wide 16:9 hero image (20px radius), 680px article body using .blog-article CSS class (Inter 16px/1.75, orange markers/links/blockquotes, code blocks with language headers). Author card, inline CTA, 'Keep reading' related posts grid, newsletter CTA. Blog FAQs use <details>/<summary> HTML styled via globals.css."
     }
