@@ -1,0 +1,531 @@
+---
+title: "Google Ads Getting Clicks but No Conversions? What to Check First (A 7-Step Triage, Cheapest Checks First)"
+excerpt: "Clicks with no leads, calls or sales come from one of four places: the counting, the clicks, the page and offer, or too little data. This is a triage sequence that rules out the cheapest causes first: conversion tracking, search terms and networks, ad-to-page match, landing page and phone handling, offer, bidding, and the statistics of how many clicks you need before zero means anything. Menu paths are checked against Google's current help pages, and benchmarks carry their year and sample."
+date: "2026-12-04"
+dateModified: "2026-12-04"
+category: "Google Ads"
+author: "Ayush Pant"
+authorRole: "Founder, Aurelius Media"
+featured: false
+published: true
+ogImage: "/blog/google-ads-clicks-but-no-conversions-cover.jpg"
+metaTitle: "Google Ads Getting Clicks but No Conversions? Check This"
+metaDescription: "Clicks but no conversions in Google Ads? Check tracking first, then search terms, the landing page, the offer and bidding. Plus how many clicks is enough."
+keywords:
+  - google ads getting clicks but no conversions
+  - google ads clicks but no conversions
+  - google ads clicks but no calls
+  - google ads clicks but no sales
+  - why are my google ads not converting
+  - google ads no conversions
+  - google ads not getting conversions
+  - google ads conversions not tracking
+speakable: true
+faqs:
+  - question: "Why is my Google Ads getting clicks but no conversions?"
+    answer: "There are four possible causes: conversions are happening but not being recorded, the clicks come from the wrong searches, networks or locations, the landing page or offer is losing people, or you do not have enough clicks yet for zero to mean anything. Check them in that order, because tracking takes minutes to verify and a landing page takes weeks to rebuild."
+  - question: "How many clicks should I get before I expect a conversion in Google Ads?"
+    answer: "Divide 1 by your expected conversion rate: at 3%, one conversion per 33 clicks on average. Chance matters, though. Thirty clicks with no conversion happens about 40% of the time at a true 3% rate. Zero becomes meaningful near 99 clicks, where the odds of bad luck fall below 5%. The shortcut is 3 divided by the conversion rate."
+  - question: "How do I know if my Google Ads conversion tracking is working?"
+    answer: "Open Goals, then Summary, and read the Status column: Active, Needs attention, Misconfigured, Awaiting conversions or Removed. Google says these labels are still rolling out, so yours may differ. Then trigger a test conversion yourself with Tag Assistant and confirm it appears. Check that the action is primary, because secondary actions only show in the All conversions column."
+  - question: "Why am I getting Google Ads clicks but no calls?"
+    answer: "A tap on the call button in an ad only opens the phone dialler. The person must tap again to place the call, so some clicks never become calls. Other causes are call reporting being switched off, tracking taps on a website number instead of real calls, ads running when nobody answers, and missed calls. Check the Click type segment and the Call details columns."
+  - question: "What is a good conversion rate for Google Ads?"
+    answer: "WordStream's 2026 benchmark of 13,474 US search campaigns, on Google and Microsoft Ads combined, puts the median conversion rate at 8.18%, from 2.64% in finance and insurance to 16.22% in animals and pets. The figures count whatever each advertiser tracks, including calls. Purchase-led categories such as furniture (2.99%) and shopping and gifts (4.01%) sit lower."
+  - question: "How long should I wait before changing a Google Ads campaign with no conversions?"
+    answer: "Long enough to collect the clicks the statistics need, plus your normal delay between click and conversion. Google says a Learning status never lasts more than 7 days, but that Smart Bidding performance typically settles over 1 to 2 conversion cycles. Once tracking is confirmed and clicks have passed roughly 3 divided by your expected conversion rate, act."
+---
+
+If Google Ads is getting clicks but no conversions, the fault is in one of four places: the counting, the clicks, the page and offer, or the amount of data you have. Check them in that order. It is also the order of cost: confirming that tracking works takes ten minutes and no money, while rebuilding a landing page takes weeks.
+
+Most advice goes straight to "fix your landing page", the slowest and most expensive place to start. Two things suggest it is often the wrong one. The first is arithmetic: at a true 3% conversion rate, 30 clicks with zero conversions happens about 40% of the time by chance alone. The second is a practitioner's observation. Conner Crowe, who manages Google Ads accounts, reports that in his own Q3 2026 benchmark of 29 lead generation accounts, [6 were counting something that is not a lead as a primary conversion](https://connercrowe.com/wasted-ad-spend/when-to-pause-underperforming-keywords-ad-groups/). His examples include a map tap, a page scroll, and a tap on a call button counted as a phone lead. That is one person's sample of 29, not an industry rate, but it shows the counting can be wrong before the page is.
+
+This post is a seven-step triage, cheapest checks first, with a section for accounts where the missing conversion is a phone call. Sources are Google's help documentation, WordStream's 2026 benchmarks, and published speed and call-handling research, all linked. Google renames menus often, so every menu path below was checked against the live help pages on 4 December 2026. If most of your spend is in Performance Max, read it alongside [Performance Max: hero or villain](/blog/performance-max-hero-or-villain).
+
+---
+
+## In a Nutshell
+
+- **Check tracking first.** Open Goals, then Summary, and read the Status column. In Google's [troubleshooter](https://support.google.com/google-ads/troubleshooter/13455130), "Misconfigured" means recording has stopped entirely.
+- **Then check the clicks.** Search terms, the network split, location options and Performance Max channel data show whether the people clicking could ever have bought.
+- **Zero needs a sample size.** At a 3% conversion rate you need about 99 clicks before zero is unlikely to be luck. The shortcut is 3 ÷ your expected conversion rate.
+- **Benchmarks are wide.** The median search conversion rate in [WordStream's 2026 data](https://www.wordstream.com/blog/2026-google-ads-benchmarks) (13,474 US search campaigns on Google and Microsoft Ads) is 8.18%, from 2.64% to 16.22% by industry.
+- **A click on a call button is not a call.** Google's [call ad flow](https://support.google.com/google-ads/answer/6341403) takes two taps: one on the ad, one in the dialler. Call ads themselves stop serving in February 2027, replaced by call assets.
+
+---
+
+## Table of Contents
+
+1. [What Should You Check First When Google Ads Gets Clicks but No Conversions?](#check-first)
+2. [Which Problem Do You Have? Symptoms, Causes and Where to Look](#which-problem)
+3. [Step 1: Is Conversion Tracking Recording Anything?](#tracking)
+4. [Step 2: Are the Clicks the Right Clicks?](#right-clicks)
+5. [Step 3: Does the Ad Promise Match the Landing Page?](#ad-to-page)
+6. [Step 4: Is the Landing Page Losing People?](#landing-page)
+7. [Google Ads Clicks but No Calls: What Is Different?](#no-calls)
+8. [Step 5: Is It the Offer or the Price?](#offer)
+9. [Step 6: Is the Bid Strategy Starved of Data or Budget?](#bidding)
+10. [Step 7: How Many Clicks Before Zero Conversions Means Something?](#how-many-clicks)
+11. [What Is a Normal Google Ads Conversion Rate by Industry?](#benchmarks)
+12. [The Bottom Line](#bottom-line)
+13. [TL;DR Cheat Sheet](#tldr)
+14. [Frequently Asked Questions](#faq)
+
+---
+
+<h2 id="check-first">What Should You Check First When Google Ads Gets Clicks but No Conversions?</h2>
+
+Check conversion tracking first, then the quality of the clicks, then the match between ad and landing page, then the page itself, then the offer, then bidding and budget. Last, check whether you have enough clicks to judge at all. Each step is cheaper to verify than the one after it.
+
+<div className="blog-stats">
+  <div className="blog-stat"><div className="blog-stat-num">8.18%</div><div className="blog-stat-label">median search conversion rate, 13,474 US campaigns on Google and Microsoft Ads, April 2025 to March 2026 (WordStream)</div></div>
+  <div className="blog-stat"><div className="blog-stat-num">99 clicks</div><div className="blog-stat-label">needed at a 3% conversion rate before zero is under 5% likely to be chance</div></div>
+  <div className="blog-stat"><div className="blog-stat-num">40%</div><div className="blog-stat-label">chance of zero conversions in 30 clicks at a true 3% rate</div></div>
+  <div className="blog-stat"><div className="blog-stat-num">7 days</div><div className="blog-stat-label">the longest a Smart Bidding "Learning" status lasts, per Google</div></div>
+</div>
+
+<ol className="blog-numbered">
+<li><strong>Tracking</strong>
+Could a conversion have been recorded? Ten minutes and a test submission.</li>
+<li><strong>Click quality</strong>
+Search terms, networks, locations and channels. About an hour.</li>
+<li><strong>Ad-to-page match</strong>
+Does the page deliver what the ad promised?</li>
+<li><strong>Landing page</strong>
+Speed, mobile experience, form length, follow-up.</li>
+<li><strong>Offer and price</strong>
+Would an informed buyer say yes?</li>
+<li><strong>Bidding and budget</strong>
+Is the strategy starved of conversions or clicks?</li>
+<li><strong>Sample size</strong>
+Is zero meaningful yet? One line of arithmetic, so do it in your head at the start.</li>
+</ol>
+
+---
+
+<h2 id="which-problem">Which Problem Do You Have? Symptoms, Causes and Where to Look</h2>
+
+Match what you see in the account to a row below, then go to the place named in the last column. Most accounts with clicks and no conversions fit one or two rows.
+
+| What you see | Likely cause | Where to look |
+|---|---|---|
+| Zero conversions, but leads or orders did arrive | Tracking is not recording | Goals > Summary, Status column |
+| Numbers in "All conversions", none in "Conversions" | Action set to secondary, or its goal is not used by the campaign | Goals > Summary, action settings |
+| GA4 shows paid key events, Google Ads shows none | Not imported, secondary, or auto-tagging off | Admin > Account settings > Auto-tagging |
+| Clicks on searches you would never bid on | Broad match or AI Max without negatives | Insights and reports > Search terms |
+| Cheap clicks, high volume, nothing after | Search partners or Display | Segment > Network (with search partners) |
+| Clicks from places you do not serve | "Presence or interest" location option | When and where your ads showed > Matched locations |
+| Performance Max spends, forms are junk or absent | Low-intent channels or a weak goal | Campaigns > Channel performance |
+| Right searches, visitors leave at once on mobile | Slow or broken mobile page | Insights and reports > Landing pages |
+| Clicks on a call button, silent phone | Taps that never dialled, missed calls | Segment > Click type; Call details columns |
+| Good traffic, good page, buyers go elsewhere | Offer or price | Competitor ads on the same search |
+
+---
+
+<h2 id="tracking">Step 1: Is Conversion Tracking Recording Anything?</h2>
+
+Start here because a tracking fault makes every other number unreadable. You need one answer: if a customer converted today, would Google Ads count it in the "Conversions" column?
+
+### Read the Status column
+
+Go to **Goals**, then **Summary**. Google's [conversion status troubleshooter](https://support.google.com/google-ads/troubleshooter/13455130) lists five statuses for each conversion action:
+
+- **Active:** working as intended.
+- **Needs attention:** issues to fix, but recording has not stopped.
+- **Misconfigured:** recording has stopped entirely because of a setup error or broken tag.
+- **Awaiting conversions:** nothing recorded in the last 7 days. Google says this usually means the action is under 48 hours old, campaigns are paused, or traffic is too low.
+- **Removed:** deleted or archived.
+
+Google's pages do not agree with each other here. The troubleshooter says some status details are still rolling out, and Google's Tag Assistant page still calls the column "Tracking status" and uses the labels "Unverified", "Tag inactive", "No recent conversions" and "Recording". Your account may show either set. "Awaiting conversions" on an account with steady clicks is ambiguous: either nobody converted or the tag never fires. The next check separates the two.
+
+### Trigger a test conversion yourself
+
+On an action marked "Needs attention", "Unverified" or "Tag inactive", hover over the status and choose **Troubleshoot** to open [Tag Assistant](https://support.google.com/google-ads/answer/10989978). On other statuses that option may not appear, and you can open Tag Assistant directly. Connect it to your site and complete the real action: submit the form, reach the thank-you page, place a test order. Google says verified actions update in the account after roughly 30 minutes.
+
+Then open the Google tag settings and select **View diagnostics**. [Tag Diagnostics](https://support.google.com/google-ads/answer/14681508) rates the tag as Excellent, Good, Needs attention, Urgent or No recent data. Google's example of "Urgent" is a tag that was detected before but not in the last 48 hours. "No recent data" means the tag has never been detected. The tool also flags landing pages with no tag at all.
+
+Usual culprits: a rebuilt form that no longer reaches the thank-you page, a renamed button, a booking widget on another domain, or a new landing page published without the tag.
+
+### Primary, secondary and GA4 imports
+
+Google splits conversion actions into [primary and secondary](https://support.google.com/google-ads/answer/11461796). Primary actions appear in "Conversions" and are used for bidding, as long as the goal they belong to is applied to the campaign. Google notes that [goals not applied to a campaign stay out of its "Conversions" column](https://support.google.com/google-ads/answer/4677036). Secondary actions appear only in "All conversions" (the exception is a secondary action placed in a custom goal). Add both columns. If "All conversions" has numbers and "Conversions" is empty, your leads are being recorded as secondary or sit in a goal the campaign does not use.
+
+The reverse is just as damaging: a page view or button click set as primary fills the Conversions column with events that are not leads. That is the pattern Conner Crowe describes in 6 of his 29 accounts.
+
+If conversions are [imported from Google Analytics](https://support.google.com/google-ads/answer/2375435), an event must first be marked as a key event. Actions created through the Analytics interface are secondary by default and must be switched to primary inside Google Ads. Analytics data can also take up to 24 hours to arrive, so yesterday always looks worse than it was.
+
+### Consent mode and enhanced conversions
+
+Google describes [two consent mode setups](https://support.google.com/google-ads/answer/10000067). In basic mode, tags are blocked until the visitor answers the banner, and nothing is sent when they decline. In advanced mode, tags send cookieless pings when consent is denied. Google models missing conversions in both setups, but says basic mode gets a general model and advanced mode a more detailed, advertiser-specific one.
+
+Two things go wrong. A banner that sends "denied" for every visitor produces a 0% consent rate, which Tag Diagnostics flags. And modelling has a threshold: Google's [consent mode modelling page](https://support.google.com/google-ads/answer/10548233) lists 700 ad clicks over a 7 day period, per country and domain grouping, as a condition. A small account with a strict banner can sit below it.
+
+[Enhanced conversions](https://support.google.com/google-ads/answer/9888656) send hashed first-party data, such as the email typed into your form, so Google can match conversions that cookies miss. It will not rescue a tag that never fires, so treat it as the second fix.
+
+### Auto-tagging and conversion lag
+
+[Auto-tagging](https://support.google.com/google-ads/answer/3095550) adds a click identifier (GCLID) to your landing page URL. Check it under **Admin > Account settings > Auto-tagging**. Google warns that the GCLID must survive any redirects, so click your own ad and watch the address bar.
+
+Allow for delay too. Google's [conversion lag page](https://support.google.com/google-ads/answer/9347141) explains that conversions are reported against the date of the original search or click, not the day they happened, so recent days look worse until late conversions arrive. The default click-through [conversion window](https://support.google.com/google-ads/answer/3123169) is 30 days. Segment by **Conversions > Days to conversion** to see how long your buyers take.
+
+<div className="blog-callout">
+  <p className="blog-callout-title">The rule for step 1</p>
+  <p><strong>Change nothing else until a conversion you triggered yourself appears in the Conversions column.</strong> If it appears, the zero is real. If it does not, you have found the problem, and fixing it costs nothing in ad spend.</p>
+</div>
+
+---
+
+<h2 id="right-clicks">Step 2: Are the Clicks the Right Clicks?</h2>
+
+Once tracking is confirmed, ask whether the people clicking could ever have become customers. Google Ads can deliver clicks from searches you did not intend, sites you have never heard of and places you do not serve.
+
+### The search terms report
+
+Go to **Campaigns > Insights and reports > Search terms**, which [lists the searches that triggered your ads](https://support.google.com/google-ads/answer/2472708). Sort by cost and read the top 50 rows. Would someone typing this want to buy what you sell, from a business like yours, now? Job seekers, students and people hunting for a free version all click ads. Add the irrelevant terms as negative keywords.
+
+The report is incomplete by design: Google omits terms without enough query activity. An agency analysis of [400+ accounts](https://searchengineland.com/ai-search-activity-invisible-google-ads-search-terms-reports-study-500872), published on Search Engine Land in November 2026, found that a large share of broad match search terms in its US Search campaigns go unreported. Its author puts the hidden share at about 40% of search terms. [Search terms insights](https://support.google.com/google-ads/answer/11386930), under Insights in the Campaigns menu, groups all queries into categories, including the hidden ones.
+
+### Match types, broad match and AI Max
+
+Google's [match type page](https://support.google.com/google-ads/answer/7478529) is direct: broad match is the default for every keyword, and ads may show on related searches that do not contain the keyword's direct meaning. Its own example has "low carb diet plan" matching "mediterranean diet books".
+
+The same page calls Smart Bidding "critical" with broad match, because bidding is meant to hold back on poor queries. That only works once there are conversions to learn from. A new account on broad match has all of the reach and none of the restraint.
+
+[AI Max for Search](https://support.google.com/google-ads/answer/15910187) goes further. It adds keywordless matching and switches on [Final URL expansion](https://support.google.com/google-ads/answer/16230205), which can send clicks to a different page on your site from the one you chose. Our recommendation for an account with no conversions: start with phrase and exact match on your highest-intent terms, and widen once conversions are recording.
+
+### Search partners and Display
+
+Search campaigns [include search partners by default](https://support.google.com/google-ads/answer/1722047), and Google's own page cautions that clicks from partner sites that list products for sale can be less targeted. Use **Segment > Network (with search partners)** to [compare Google Search, partners and Display](https://support.google.com/google-ads/answer/2454072). If partners take clicks and produce nothing, open the campaign settings, expand **Networks** and untick "Include Google search partners".
+
+The same section holds "Include Google Display Network", and this part of Google Ads is changing. Google's [Display Expansion page](https://support.google.com/google-ads/answer/7193800) says channel prioritisation options have been available since October 2026, and that Search campaigns with Display Expansion switched on move to the new model automatically from February 2027, when spend may shift between Google Search, search partners and Display. Google's [channel prioritisation page](https://support.google.com/google-ads/answer/18385152) dates the start to 15 October 2026 and says the controls are still rolling out, so your account may not show them yet. Where they do appear, you can set a channel to Low priority and cap its share of the daily budget, and Google says a 0% cap stops spend on that channel. If you are not buying Display on purpose, check this now.
+
+### Performance Max and Demand Gen
+
+These campaigns buy across several channels, so a click total says little. Open **Channel performance** in the Campaigns menu. Google's [report](https://support.google.com/google-ads/answer/16260130) splits results across Search, YouTube, Display, Discover, Gmail, Maps and search partners.
+
+For Performance Max queries, open Search terms and choose [**Search terms and landing pages for Performance Max**](https://support.google.com/google-ads/answer/16327396). For placements, use **Insights and reports > Report editor > Performance Max campaigns placement**. Google says this [placement report](https://support.google.com/google-ads/answer/11465047) is a brand safety tool, not a performance report, so use it to exclude obvious junk. The channel prioritisation controls described above are also listed for Performance Max, where search partners and Display can each be set to Low priority while Search, YouTube, Maps, Gmail and Discover are treated as one block. Google says they are rolling out gradually.
+
+Demand Gen [serves on YouTube, Discover, Gmail, Maps and Display](https://support.google.com/google-ads/answer/13695777), where nobody was searching for you. Judge it like paid social, not like Search.
+
+### Location, brand and invalid clicks
+
+Google's default [location option](https://support.google.com/google-ads/answer/1722038) reaches people in your area and people who have shown interest in it, which includes someone abroad researching your city. Google recommends the default. For a plumber or a clinic it is the wrong setting. Check **Insights and reports > When and where your ads showed > Matched locations**, then follow [Google's steps](https://support.google.com/google-ads/answer/9376662): Campaigns > Settings > **Locations** > **Location options** > "Presence".
+
+If you have a few conversions, check whether they all came from searches for your own name. Google offers [brand exclusions](https://support.google.com/google-ads/answer/13721847) for Search and Performance Max, so you can judge non-brand on its own.
+
+In our view bots get blamed too early. Google [filters invalid traffic](https://support.google.com/google-ads/answer/11182074) before billing and credits what it finds later. Add the **Invalid clicks** column to see how much was removed.
+
+### A worked example
+
+An illustration with invented numbers. A campaign shows 400 clicks and 4 conversions: a 1% conversion rate. The search terms report shows 150 clicks on irrelevant queries, and the network segment shows 90 other clicks from search partners with no conversions.
+
+That leaves 400 − 150 − 90 = 160 relevant clicks. 4 ÷ 160 = 2.5%. The page converts two and a half times better than the headline number suggested, and 60% of the clicks (240 of 400) never reached a buyer. No landing page change would have fixed that.
+
+---
+
+<h2 id="ad-to-page">Step 3: Does the Ad Promise Match the Landing Page?</h2>
+
+If the right people click and still leave, compare what the ad said with the first screen of the page. Someone who clicks "Emergency Boiler Repair, Same Day" and lands on a general heating page has to find the offer again.
+
+Open your three highest-spend ads next to their landing pages. Does the headline repeat the service named in the ad? Is the price, discount or time promise visible without scrolling? Does the page ask for the same action the ad implied?
+
+Google offers a rough pointer. Add the [Quality Score](https://support.google.com/google-ads/answer/6167118) columns to the keywords table: "Ad relevance" and "Landing page experience" are each rated Above average, Average or Below average. Google says Quality Score is a diagnostic, not an auction input, so read it as a hint.
+
+Also check which pages receive traffic. **Campaigns > Insights and reports > Landing pages** [lists every landing page](https://support.google.com/google-ads/answer/7543502). If Final URL expansion or Performance Max has been sending visitors to your blog, it shows here.
+
+<div className="blog-compare">
+<div className="blog-compare-dont">
+
+#### ✕ Ad and page that disagree
+
+- Ad promises "from $49", page shows no price.
+- Every ad group lands on the home page.
+- Ad says "Call now", page leads with a long form.
+
+</div>
+<div className="blog-compare-do">
+
+#### ✓ Ad and page that agree
+
+- The offer in the ad sits in the first screen.
+- Each ad group lands on the page for that service.
+- The page's main action is the one the ad asked for.
+
+</div>
+</div>
+
+---
+
+<h2 id="landing-page">Step 4: Is the Landing Page Losing People?</h2>
+
+A landing page loses paid visitors in four ways: it loads slowly, it works badly on a phone, the form asks too much, or nobody follows up. Each can be measured.
+
+### Speed
+
+Google's standard for a good load is a [Largest Contentful Paint of 2.5 seconds or less](https://web.dev/articles/lcp) at the 75th percentile of visits. The HTTP Archive's [2025 Web Almanac](https://almanac.httparchive.org/en/2025/performance) found 62% of websites reach a good LCP on phones and 48% of mobile sites pass all three Core Web Vitals. About half fail at least one.
+
+The cost is documented, with caveats. [Milliseconds Make Millions](https://www.thinkwithgoogle.com/_qs/documents/9757/Milliseconds_Make_Millions_report_hQYAbZJ.pdf), a 2020 report commissioned by Google and prepared by Deloitte, modelled about four weeks of mobile site data from 37 brands in Europe and the US (30 million user sessions). A 0.1 second improvement in load speed went with 8.4% more conversions on retail sites and 10.1% more on travel sites. For the six lead generation brands the result was mixed: more visitors who started a form finished it, but overall conversion rates fell. It is a correlation from 2020 across 37 brands, so read it as direction, not as a forecast for your page. Test your landing page, not your home page, and read the mobile result.
+
+### Mobile experience
+
+Unbounce reports that mobile accounts for [83% of landing page visits](https://unbounce.com/landing-pages/whats-a-good-conversion-rate/) in its benchmark data. Google's [Landing pages help page](https://support.google.com/google-ads/answer/7543502) still describes a "Mobile-friendly click rate" column, where anything under 100% deserves a look. Treat it with care: Google says the column relies on its Mobile-Friendly Test, a tool Google Search [said it would retire from December 2023](https://developers.google.com/search/blog/2023/04/page-experience-in-search), and the help page does not say what replaced it. If the column is blank or missing in your account, skip it. Then segment the Campaigns table by **Device**. A mobile conversion rate far below desktop on the same keywords points at the page.
+
+<div className="blog-tip">
+<div className="blog-tip-title">THE FIVE-MINUTE TEST</div>
+
+Turn off Wi-Fi, open your landing page on your phone and complete the form with your thumb. Most problems show within one attempt: a cookie banner over the button, a field that zooms the page, a phone number that cannot be tapped.
+
+</div>
+
+### Form length and follow-up
+
+Leadpages publishes [form conversion medians](https://leadpages.com/benchmarks/form-fields-conversion-rate) for more than 5,700 landing pages on its platform, for the 90 days to 16 November 2026:
+
+| Form | Median form conversion rate |
+|---|---|
+| 1 field | 0.51% |
+| 2 fields | 7.43% |
+| 3 fields | 4.58% |
+| 4 to 5 fields | 1.54% |
+| 6 or more fields | 1.90% |
+| Asks for a phone number | 1.81% |
+| No phone field | 3.80% |
+| All pages | 1.96% |
+
+Leadpages notes this describes groups of pages and does not prove cause, and the pattern is not a straight line: one-field forms had the lowest median of any group, and forms with six or more fields edged ahead of those with four or five. What the figures do show is that two and three field forms did best and that asking for a phone number went with a lower rate. Ask for what the first conversation needs and collect the rest later. Shorter forms can bring weaker leads, a trade-off we cover in [why ads generate low-quality leads](/blog/meta-ads-bad-quality-leads).
+
+Then there is follow-up. InsideSales' [2021 lead response study](https://www.insidesales.com/response-time-matters/) of 5.7 million inbound leads found conversion rates were more than 8 times higher when the first contact attempt came within five minutes than when it came between five minutes and 24 hours later. It is a sales software vendor's own research, so treat the multiple as indicative. If your complaint is "leads but no sales", look here first.
+
+---
+
+<h2 id="no-calls">Google Ads Clicks but No Calls: What Is Different?</h2>
+
+When the conversion you want is a phone call, there are extra failure points: the click may never have become a dialled call, the call may not have been tracked, or nobody answered. Check them in that order.
+
+### A click on a call button is not a call
+
+First, the format itself is on its way out. Google's [call ads page](https://support.google.com/google-ads/answer/6341403) says the options to create new call ads were removed in February 2026 and that existing call ads stop receiving impressions in February 2027. Phone numbers now go on responsive search ads as [call assets](https://support.google.com/google-ads/answer/2453991). If you still run call ads, move them before then.
+
+The same page describes how a call ad works in four steps: the ad shows, someone taps the Call button, their dialler opens with the number filled in, and they tap again to place the call. The click happens at step two and the call at step four. Some people never take the last step. Google's call assets page does not spell out the same steps, but it does say a click on a call asset is charged like a headline click, so there too you pay for the tap and not for a finished call.
+
+Where an ad has both a headline and a call button, taps on the headline go to your website and are not call attempts. Segment by **Click type** to separate them: Google's [segment list](https://support.google.com/google-ads/answer/2454072) includes "Mobile Clicks-to-Call" alongside "Headline".
+
+### Is the call being tracked?
+
+Google supports [four kinds of call conversion](https://support.google.com/google-ads/answer/6100664): calls from ads, calls to a forwarding number shown on your website, clicks on a number on your mobile site, and imported calls. For the third, Google states it can only track the clicks, not the calls themselves. If that is your only call tracking, the account is counting taps.
+
+The first two depend on [call reporting](https://support.google.com/google-ads/answer/2454052), a setting in Account settings. Switched on, ads show a Google forwarding number and calls can be measured. Switched off, ads show your own number and Google cannot track them. Forwarding numbers are available only in the countries listed on that page.
+
+Also, a "phone call" in reports has no length requirement while a call conversion does, so [calls will outnumber call conversions](https://support.google.com/google-ads/answer/7180997). Place a test call from an ad to confirm it appears.
+
+### Is anyone answering?
+
+Add the **Call details** columns to see whether each call was missed or received. Missed calls are common. CallRail's [January 2025 report](https://www.callrail.com/blog/callrail-releases-benchmark-report) on small businesses, based on 1.1 million leads, put missed call rates at 32% in healthcare, 28% in legal and 14% in home services. Invoca, a call tracking vendor, says in its own [2026 home services benchmark report](https://www.invoca.com/reports/the-invoca-home-services-lead-conversion-benchmarks-report-2026) that 52% of inbound calls are answered by a person. That count includes misdials and quick hang-ups: for calls longer than 30 seconds the answer rate is 73%. The figures are averages across Invoca customers, and the report gives no separate call count for home services.
+
+The account-side fix is the [ad schedule](https://support.google.com/google-ads/answer/2404244). Campaigns show ads all day by default, so a business that answers 9 to 6 pays for evening taps that reach voicemail. Schedule ads that carry a call button for the hours someone picks up.
+
+---
+
+<h2 id="offer">Step 5: Is It the Offer or the Price?</h2>
+
+If tracking works, the clicks are relevant, and the page matches the ad and loads quickly, the remaining explanation is the offer. No account setting fixes that, which is why it comes fifth: be sure before you conclude it.
+
+A Search Engine Land piece on [PPC constraints](https://searchengineland.com/ppc-growth-blocker-diagnose-fix-468368) describes the symptom as plenty of clicks at a tolerable price that mostly fail to convert. Its advice is to work on landing pages, offers and the sales funnel, and to stop launching traffic campaigns until that is done.
+
+There is no report labelled "offer", so use comparisons:
+
+- **Search your own keyword.** If competitors show a price, a guarantee or same-day availability and you show "contact us for a quote", you lost a comparison.
+- **Compare channels on the same page.** If organic or email visitors convert there and paid visitors do not, go back to step 2. If nobody converts, it is the page or the offer.
+- **Check for price shock.** If ads attract budget searchers and your price is premium, add "cheap" and "free" as negatives, or state the price in the ad.
+
+<div className="blog-inline-cta">
+<p className="blog-inline-cta-title">Clicks coming in and nothing to show for them?</p>
+<p className="blog-inline-cta-desc">We'll run this triage with you: conversion status, search terms, networks, locations and the landing page, and tell you which problem you have. Free, 15 minutes.</p>
+<a href="https://cal.com/aureliusmedia/15min" target="_blank" rel="noopener noreferrer" className="blog-inline-cta-btn">Book a Free 15-Minute Google Ads Check →</a>
+</div>
+
+---
+
+<h2 id="bidding">Step 6: Is the Bid Strategy Starved of Data or Budget?</h2>
+
+Bidding comes sixth because automated bidding depends on everything above it. Smart Bidding learns from recorded conversions. With broken tracking it learns nothing, with a weak goal it learns the wrong thing, and with a tiny budget it learns slowly.
+
+### What "Learning" means
+
+Google's [Smart Bidding learning page](https://support.google.com/google-ads/answer/13020501) says the "Learning" status marks a structural change (a new strategy, a change in what it covers, or a new conversion goal) and never lasts more than 7 days. Budget, target and creative changes do not trigger it.
+
+Performance settling is a separate matter. Google says it typically converges within 1 to 2 conversion cycles, a [conversion cycle](https://support.google.com/google-ads/answer/12943036) being the time from click to conversion. If buyers take three weeks to decide, allow three to six.
+
+### How many conversions Smart Bidding wants
+
+- **Target ROAS, Search and Shopping:** [at least 15 conversions in the past 30 days](https://support.google.com/google-ads/answer/6268637).
+- **Target ROAS, Demand Gen:** at least 50 conversions in the past 35 days in the campaign (10 in the past 7), or 100 across all Demand Gen campaigns.
+- **Target CPA:** Google says advertisers can [start with no conversion history](https://support.google.com/google-ads/answer/6268632), and on the same page recommends judging results over 30 days that include at least 30 conversions.
+
+An account with no conversions is far from all of these. Google's guidance pulls two ways here: Target CPA is allowed from day one, yet there is nothing to judge it on until conversions arrive. [Maximize conversions](https://support.google.com/google-ads/answer/7381968) will still do what Google says it does: aim to spend the full daily budget. With no history, it buys the clicks it can get.
+
+Our recommendation: hold off on Target CPA or Target ROAS, tighten targeting by hand (step 2) so the available clicks are good ones, record the first conversions, then hand over more control.
+
+### Budgets too small to read
+
+A worked example with [WordStream's 2026 medians](https://www.wordstream.com/blog/2026-google-ads-benchmarks) for home improvement: $8.33 per click, 8.05% conversion rate.
+
+- $20 a day ÷ $8.33 = 2.4 clicks a day, about 72 a month.
+- At 8.05%, that is 5.8 expected conversions a month.
+- At half the median (4%), it is 2.9 a month. In one week (about 17 clicks), the chance of no conversions is 0.96 to the power of 17: about 50%.
+
+A coin-flip chance of an empty week is a budget too small to read weekly, not a failing campaign. Judge it monthly, concentrate it on fewer keywords, or raise it.
+
+For Demand Gen, Google recommends a daily budget of [at least 10 times your target CPA](https://support.google.com/google-ads/answer/13695777). At a $50 target, that is $500 a day.
+
+### The wrong conversion goal
+
+If the primary conversion is a page view or a button click, Smart Bidding finds people who do that cheaply, and the Conversions column fills while the phone stays quiet. Elevarus describes the Performance Max version as a [spam loop](https://elevarus.com/performance-max-spam-leads-how-to-stop/): a campaign told to maximise form fills, with no lead quality fed back, buys whichever fills cost least. Those count as conversions, so it buys more of them.
+
+The fix is to feed real outcomes back, such as qualified leads and sales. We cover the mechanics in [Google Ads for real estate](/blog/google-ads-for-real-estate) and [Google Ads for EdTech](/blog/google-ads-for-edtech). Also read the [bid strategy status](https://support.google.com/google-ads/answer/6263057): "Limited" shows its reason on hover.
+
+---
+
+<h2 id="how-many-clicks">Step 7: How Many Clicks Before Zero Conversions Means Something?</h2>
+
+Zero conversions only tells you something once you have enough clicks that zero would be surprising. The number depends on the conversion rate you should expect: about 99 clicks at 3%, about 36 at 8%. Below that, a bad run and a broken campaign look identical.
+
+### The arithmetic
+
+If the true conversion rate is p, the chance that n clicks in a row do not convert is (1 − p) to the power of n. At 3%:
+
+- 23 clicks with zero conversions: 50% likely by luck.
+- 30 clicks: 40%.
+- 99 clicks: 4.9%.
+
+At 99 clicks, zero would happen less than one time in twenty, so it is reasonable to conclude the real rate is below 3%.
+
+| Expected conversion rate | Clicks per conversion | Zero is a coin flip at | Zero is under 5% likely at | 3 ÷ rate |
+|---|---|---|---|---|
+| 1% | 100 | 69 clicks | 299 clicks | 300 |
+| 2% | 50 | 35 | 149 | 150 |
+| 3% | 33 | 23 | 99 | 100 |
+| 5% | 20 | 14 | 59 | 60 |
+| 8% | 12.5 | 9 | 36 | 38 |
+| 10% | 10 | 7 | 29 | 30 |
+
+The last column is the [rule of three](https://en.wikipedia.org/wiki/Rule_of_three_%28statistics%29): if an event has not happened in n trials, the upper end of a 95% confidence interval for its rate is about 3 ÷ n. Turned around, you need about 3 ÷ p clicks without a conversion before you can say the rate is below p.
+
+### Turning that into money
+
+Multiply by your cost per click. With WordStream's 2026 medians:
+
+- **Real estate** (3.70%, $3.22 a click): 80 clicks, about $258.
+- **Attorneys and legal** (5.55%, $9.87): 53 clicks, about $523.
+- **Home improvement** (8.05%, $8.33): 36 clicks, about $300.
+
+Those are minimum test budgets per campaign or landing page. They assume you perform at the median, which a new account usually should not. Halve the rate and the clicks roughly double.
+
+Practitioner rules land close to this. Creekside Marketing [holds off on a decision](https://creeksidemarketingpros.com/blog/google-ads-when-to-make-changes-statistical-significance/) until a segment has had 2 to 3 times as many clicks as one conversion should take: 40 to 60 clicks at a 5% rate. Its 3x figure is the rule of three. Its 2x figure is looser, since 40 clicks with nothing at a true 5% still happens about 13% of the time. Conner Crowe's [pause rule](https://connercrowe.com/wasted-ad-spend/when-to-pause-underperforming-keywords-ad-groups/) is twice the target CPA in spend with zero conversions across at least 100 clicks.
+
+### Two cautions
+
+**Apply it at the level you are judging.** 300 clicks across 40 keywords is about 8 each. You can judge the campaign and the page, not the individual keywords.
+
+**Steps 1 and 2 need no sample.** A tag that does not fire and a search terms report full of job seekers are wrong at 20 clicks. The statistics only govern conclusions about conversion rate.
+
+---
+
+<h2 id="benchmarks">What Is a Normal Google Ads Conversion Rate by Industry?</h2>
+
+The most recent large benchmark puts the median search conversion rate at 8.18%, with industries from 2.64% to 16.22%. Use your industry's figure to set the expectation in step 7, and treat it as a ceiling for a new account.
+
+[WordStream's 2026 benchmarks](https://www.wordstream.com/blog/2026-google-ads-benchmarks) cover 13,474 US search campaigns on Google and Microsoft Ads between 1 April 2025 and 31 March 2026. Its "averages" are medians. The last column is our arithmetic from step 7.
+
+| Industry | Conversion rate | Cost per click | Cost per lead | Clicks before zero is under 5% likely |
+|---|---|---|---|---|
+| Animals and pets | 16.22% | $4.06 | $31.50 | 17 |
+| Education and instruction | 13.14% | $4.81 | $77.48 | 22 |
+| Dentists and dental services | 10.67% | $8.00 | $72.97 | 27 |
+| Home and home improvement | 8.05% | $8.33 | $90.92 | 36 |
+| Attorneys and legal services | 5.55% | $9.87 | $131.63 | 53 |
+| Business services | 4.85% | $5.87 | $93.69 | 61 |
+| Apparel, fashion and jewellery | 4.50% | $4.44 | $97.51 | 66 |
+| Shopping, collectibles and gifts | 4.01% | $4.14 | $49.40 | 74 |
+| Real estate | 3.70% | $3.22 | $102.51 | 80 |
+| Furniture | 2.99% | $3.97 | $106.70 | 99 |
+| Finance and insurance | 2.64% | $3.39 | $74.44 | 112 |
+| **All industries** | **8.18%** | **$5.42** | **$66.69** | **36** |
+
+Three cautions.
+
+**A "conversion" is whatever each advertiser tracks.** Calls, forms, chats and purchases are all in there. Purchase-led categories (furniture, shopping, apparel) sit at the low end.
+
+**It is a median of running campaigns.** Half of them are below these figures.
+
+**Other datasets differ.** Unbounce's analysis of [41,000 landing pages](https://unbounce.com/average-conversion-rates-landing-pages/) in Q4 2024 found a 6.6% median across all traffic sources. A smaller set of [64 accounts](https://enlightened-media.com/blog/google-ads-clicks-but-no-leads/) from Enlightened Media shows the spread inside one industry: roughly 1.9% to 8.2% in dental and 7.4% to 17.2% for law firms.
+
+For cost benchmarks across platforms, see [Meta ads vs Google ads](/blog/meta-ads-vs-google-ads-budget).
+
+---
+
+<h2 id="bottom-line">The Bottom Line</h2>
+
+Clicks without conversions is a symptom with four possible causes, and the account will tell you which one you have if you ask in the right order. Confirm a conversion can be recorded. Read where the clicks came from. Hold the ad against the page. Test the page on a phone. Question the offer. Only then look at bidding.
+
+Keep the sample size in mind throughout. Thirty clicks is not a verdict at any normal conversion rate. Three divided by your expected conversion rate is.
+
+Our [Meta ads ROAS diagnosis](/blog/fix-meta-ads-roas) follows a similar order for Facebook and Instagram. If you would rather have someone run the triage and then the account, that is what Aurelius Media's [Google Ads management](/services/google-ads) service does.
+
+---
+
+<h2 id="tldr">TL;DR Cheat Sheet</h2>
+
+- **Order:** tracking, click quality, ad-to-page match, landing page, offer, bidding, sample size.
+- **Tracking:** Goals > Summary > Status column. Test with Tag Assistant. Confirm the action is primary. Conversions created from the Analytics interface start as secondary.
+- **Clicks:** Insights and reports > Search terms. Segment by Network (with search partners). Check Matched locations. For Performance Max and Demand Gen, open Channel performance.
+- **Page:** LCP of 2.5 seconds or less on mobile, fewer form fields, the ad's offer in the first screen.
+- **Calls:** a tap on a call button needs a second tap in the dialler. Segment by Click type, turn on call reporting, fix the ad schedule.
+- **Bidding:** Learning lasts at most 7 days. Target ROAS on Search wants 15 conversions in 30 days.
+- **Sample size:** 3 ÷ expected conversion rate. About 100 clicks at 3%, 60 at 5%, 38 at 8%.
+
+---
+
+<h2 id="faq">Frequently Asked Questions</h2>
+
+<details>
+<summary>Why is my Google Ads getting clicks but no conversions?</summary>
+
+There are four possible causes: conversions are happening but not being recorded, the clicks come from the wrong searches, networks or locations, the landing page or offer is losing people, or you do not have enough clicks yet for zero to mean anything. Check them in that order, because tracking takes minutes to verify and a landing page takes weeks to rebuild.
+
+</details>
+
+<details>
+<summary>How many clicks should I get before I expect a conversion in Google Ads?</summary>
+
+Divide 1 by your expected conversion rate: at 3%, one conversion per 33 clicks on average. Chance matters, though. Thirty clicks with no conversion happens about 40% of the time at a true 3% rate. Zero becomes meaningful near 99 clicks, where the odds of bad luck fall below 5%. The shortcut is 3 divided by the conversion rate.
+
+</details>
+
+<details>
+<summary>How do I know if my Google Ads conversion tracking is working?</summary>
+
+Open Goals, then Summary, and read the Status column: Active, Needs attention, Misconfigured, Awaiting conversions or Removed. Google says these labels are still rolling out, so yours may differ. Then trigger a test conversion yourself with Tag Assistant and confirm it appears. Check that the action is primary, because secondary actions only show in the All conversions column.
+
+</details>
+
+<details>
+<summary>Why am I getting Google Ads clicks but no calls?</summary>
+
+A tap on the call button in an ad only opens the phone dialler. The person must tap again to place the call, so some clicks never become calls. Other causes are call reporting being switched off, tracking taps on a website number instead of real calls, ads running when nobody answers, and missed calls. Check the Click type segment and the Call details columns.
+
+</details>
+
+<details>
+<summary>What is a good conversion rate for Google Ads?</summary>
+
+WordStream's 2026 benchmark of 13,474 US search campaigns, on Google and Microsoft Ads combined, puts the median conversion rate at 8.18%, from 2.64% in finance and insurance to 16.22% in animals and pets. The figures count whatever each advertiser tracks, including calls. Purchase-led categories such as furniture (2.99%) and shopping and gifts (4.01%) sit lower.
+
+</details>
+
+<details>
+<summary>How long should I wait before changing a Google Ads campaign with no conversions?</summary>
+
+Long enough to collect the clicks the statistics need, plus your normal delay between click and conversion. Google says a Learning status never lasts more than 7 days, but that Smart Bidding performance typically settles over 1 to 2 conversion cycles. Once tracking is confirmed and clicks have passed roughly 3 divided by your expected conversion rate, act.
+
+</details>
